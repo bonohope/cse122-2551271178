@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FFFFFF;
+    color: #222222;
+    margin: 0;
+}
+
+.khung {
+    max-width: 1062px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    min-height: 100vh;
+    border: 16px solid #E9EDF3;
+}
+
+header {
+    padding: 6px 22px 10px;
+    border-bottom: 3px solid #1668C1;
+}
+
+header h1 {
+    margin: 0;
+    color: #1668C1;
+    font-size: 26px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+nav {
+    background: #F7F9FC;
+    border-right: 1px solid #E3E8EF;
+    padding: 16px;
+}
+
+.nhan-menu {
+    margin: 0 0 8px;
+    color: #777777;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    line-height: 1.75;
+}
+
+nav a {
+    color: #1668C1;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 26px 22px;
+}
+
+.chuyen-muc {
+    margin-bottom: 8px;
+}
+
+.chuyen-muc h2 {
+    margin: 0 0 6px;
+    background: #1668C1;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: normal;
+    padding: 7px 12px;
+    border-radius: 3px;
+}
+
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px dashed #E3E8EF;
+}
+
+.bai-viet h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+}
+
+.bai-viet h3 a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.bai-viet h3 a:hover {
+    text-decoration: underline;
+}
+
+.bai-viet p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: auto;
+    border-radius: 4px;
+}
+
+@media (max-width: 700px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        border-right: 0;
+        border-bottom: 1px solid #E3E8EF;
+    }
+
+    .bai-viet {
+        grid-template-columns: 1fr 100px;
+        gap: 14px;
+    }
+
+    .bai-viet img {
+        width: 100px;
+    }
+}

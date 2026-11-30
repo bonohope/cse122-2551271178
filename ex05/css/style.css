@@ -1,10 +1,9 @@
-/* ===== Thiết lập chung ===== */
 * {
     box-sizing: border-box;
 }
 
 body {
-    font-family: "Times New Roman", Times, serif;   /* hỗ trợ đầy đủ dấu tiếng Việt */
+    font-family: "Times New Roman", Times, serif;
     background: #ffffff;
     color: #222222;
     margin: 0;
@@ -16,7 +15,6 @@ body {
     margin: 0 auto;
 }
 
-/* ===== Tiêu đề công ty ===== */
 h1 {
     color: #C2185B;
     font-size: 26px;
@@ -24,7 +22,6 @@ h1 {
     margin: 0 0 22px;
 }
 
-/* ===== Lưới 2 cột ===== */
 .bo-cuc-2-cot {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -38,7 +35,6 @@ h1 {
     height: auto;
 }
 
-/* ===== Nhãn tiêu đề mục ===== */
 .nhan-muc {
     display: inline-block;
     background: #FFC0CB;
@@ -49,7 +45,6 @@ h1 {
     margin: 0 0 6px;
 }
 
-/* ===== Danh sách ===== */
 .ds-vuong,
 .ds-tron {
     line-height: 1.9;
@@ -57,14 +52,13 @@ h1 {
 }
 
 .ds-vuong {
-    list-style-type: square;   /* chấm vuông đặc */
+    list-style-type: square;
 }
 
 .ds-tron {
-    list-style-type: circle;   /* chấm tròn rỗng */
+    list-style-type: circle;
 }
 
-/* ===== Dòng bản quyền ===== */
 .ban-quyen {
     color: #0000EE;
     text-decoration: underline;
@@ -72,7 +66,6 @@ h1 {
     margin: 12px 0 0;
 }
 
-/* ===== Màn hình nhỏ: xếp 1 cột ===== */
 @media (max-width: 600px) {
     .bo-cuc-2-cot {
         grid-template-columns: 1fr;

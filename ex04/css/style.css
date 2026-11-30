@@ -1,5 +1,5 @@
 body {
-    font-family: "Times New Roman", Times, serif;   /* hỗ trợ đầy đủ dấu tiếng Việt */
+    font-family: "Times New Roman", Times, serif;
     background: #ffffff;
     color: #222;
     margin: 0;
@@ -11,7 +11,6 @@ article {
     margin: 0 auto;
 }
 
-/* 1. Tiêu đề 2 dòng */
 h1 {
     color: #1565C0;
     font-size: 26px;
@@ -26,7 +25,6 @@ h1 span {
     font-size: 0.7em;
 }
 
-/* 2. Ảnh toàn cảnh */
 .anh-banner {
     display: block;
     width: 100%;
@@ -36,7 +34,6 @@ h1 span {
     margin: 16px 0;
 }
 
-/* Đoạn văn */
 p {
     font-size: 15px;
     line-height: 1.9;
@@ -44,7 +41,6 @@ p {
     margin: 16px 0;
 }
 
-/* 6. Chữ cái đầu đoạn (Drop Cap) */
 p::first-letter {
     float: left;
     color: #C62828;
@@ -54,7 +50,6 @@ p::first-letter {
     padding: 0.1rem 0.35rem 0 0;
 }
 
-/* 4. Thanh tiêu đề phụ */
 h2 {
     background: #1565C0;
     color: #ffffff;

@@ -13,7 +13,7 @@ dựng bằng HTML5 và CSS3 theo đặc tả bài tập ex08 (môn CSE122).
 
 - Tiêu đề trang màu xanh `#1668C1`, có đường kẻ xanh bên dưới.
 - Bố cục **2 cột** bằng CSS Grid: menu chuyên mục **dọc** bên trái, nội dung bên phải.
-- 5 chuyên mục: Tình yêu và gia đình, Sức khỏe, Du lịch, Ẩm thực, Âm nhạc.
+- 4 chuyên mục: Tình yêu và gia đình, Sức khỏe, Ẩm thực, Âm nhạc.
   Mỗi mục trong menu là liên kết neo tới chuyên mục tương ứng.
 - Tiêu đề chuyên mục nền xanh `#1668C1`, chữ trắng.
 - Mỗi bài viết gồm tiêu đề (liên kết tới chính bài viết), đoạn tóm tắt và **ảnh 140px**
@@ -38,7 +38,6 @@ ex08/
 │   ├── comtrua.jpg
 │   ├── Suc_khoe_03.jpg
 │   ├── nosmoke.jpg
-│   ├── du_lich.jpg
 │   ├── Am_thuc.jpg
 │   ├── nhac_thieu_nhi.jpg
 │   └── Nhac_dan_ca.jpg
@@ -47,8 +46,7 @@ ex08/
     └── demo-dark.png
 ```
 
-Tên ảnh đặt đúng theo đặc tả của đề. Ảnh `du_lich.jpg` (Vịnh Hạ Long) được bổ sung
-cho chuyên mục Du lịch.
+Tên ảnh đặt đúng theo đặc tả của đề.
 
 ## Cách chạy
 

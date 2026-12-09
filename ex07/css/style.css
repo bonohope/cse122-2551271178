@@ -99,6 +99,19 @@ header h1 {
     margin-bottom: 0;
 }
 
+/* Khối kết trang: ghi chú chương trình khuyến mãi */
+.chan-km {
+    background: var(--brand-pink);
+    color: var(--brand-red);
+    text-align: center;
+    font-size: 14px;
+    padding: 10px 16px;
+}
+
+.chan-km p {
+    margin: 0;
+}
+
 @media (max-width: 600px) {
     .than-km {
         grid-template-columns: 1fr;

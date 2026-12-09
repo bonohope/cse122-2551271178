@@ -128,3 +128,20 @@ main {
         font-size: 1rem;
     }
 }
+
+/* =========================================
+   Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối.
+   Chế độ sáng vẫn giữ đúng màu theo đặc tả.
+   ========================================= */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-body: #121212;      /* nền trang tối */
+        --bg-page: #1E1D17;      /* khung thơ: tông giấy tối */
+        --frame-border: #5A5A5A;
+        --title-bg: #3D1F2A;     /* hồng trầm */
+        --title-color: #FF6B6B;  /* đỏ sáng cho dễ đọc */
+        --verse-blue: #8AA8FF;   /* xanh sáng */
+        --verse-red: #FF7A7A;
+        --rule-color: #8AA8FF;
+    }
+}

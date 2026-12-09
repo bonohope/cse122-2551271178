@@ -42,6 +42,13 @@ h1 span {
     object-fit: cover;
     border-radius: 8px;
     margin: 16px 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng phóng nhẹ ảnh khi rê chuột */
+.anh-banner:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 p {

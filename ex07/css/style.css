@@ -94,6 +94,11 @@ header h1 {
     line-height: 1.8;
 }
 
+/* Bỏ lề dưới của phần tử cuối mỗi cột để khoảng cách quanh vạch chia đều nhau */
+.cot > :last-child {
+    margin-bottom: 0;
+}
+
 @media (max-width: 600px) {
     .than-km {
         grid-template-columns: 1fr;

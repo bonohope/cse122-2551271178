@@ -1,11 +1,21 @@
+/* ===== Biến màu dùng chung ===== */
+:root {
+    --page-bg: #0f172a;          /* nền trang xanh đen */
+    --card-bg: #1e293b;          /* nền thẻ figure */
+    --text: #e2e8f0;             /* chữ chính, chú thích ảnh */
+    --muted: #94a3b8;            /* dòng mô tả */
+    --accent: #38bdf8;           /* viền focus và hover */
+    --shadow: rgba(0, 0, 0, 0.45);
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #0f172a;
-    color: #e2e8f0;
+    background: var(--page-bg);
+    color: var(--text);
     margin: 0;
     padding: 32px 16px;
 }
@@ -23,7 +33,7 @@ h1 {
 
 .mo-ta {
     margin: 0 0 24px;
-    color: #94a3b8;
+    color: var(--muted);
     font-size: 14px;
     text-align: center;
 }
@@ -36,7 +46,7 @@ h1 {
 
 figure {
     margin: 0;
-    background: #1e293b;
+    background: var(--card-bg);
     border-radius: 10px;
     overflow: hidden;
 }

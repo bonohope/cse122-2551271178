@@ -10,7 +10,7 @@ body {
     padding: 40px 16px;
 }
 
-.the-form {
+.form-card {
     max-width: 660px;
     margin: 0 auto;
     background: #FFFFFF;
@@ -40,17 +40,17 @@ form {
     padding: 22px 26px 26px;
 }
 
-.dong-2-cot {
+.two-col-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
-.o-nhap {
+.field {
     margin-bottom: 16px;
 }
 
-.o-nhap label {
+.field label {
     display: block;
     margin-bottom: 6px;
     font-size: 14px;
@@ -85,7 +85,7 @@ textarea {
     resize: vertical;
 }
 
-.dong-dong-y {
+.consent-row {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -93,19 +93,19 @@ textarea {
     font-size: 14px;
 }
 
-.dong-dong-y input {
+.consent-row input {
     width: 16px;
     height: 16px;
     margin: 0;
     accent-color: #0f766e;
 }
 
-.nhom-nut {
+.button-group {
     display: flex;
     gap: 12px;
 }
 
-.nhom-nut button {
+.button-group button {
     padding: 11px 24px;
     font-family: inherit;
     font-size: 15px;
@@ -114,26 +114,26 @@ textarea {
     cursor: pointer;
 }
 
-.nut-gui {
+.btn-submit {
     background: #0f766e;
     color: #FFFFFF;
 }
 
-.nut-gui:hover {
+.btn-submit:hover {
     background: #0b5e58;
 }
 
-.nut-nhap-lai {
+.btn-reset {
     background: #e2e8f0;
     color: #1F2937;
 }
 
-.nut-nhap-lai:hover {
+.btn-reset:hover {
     background: #cbd5e1;
 }
 
 @media (max-width: 560px) {
-    .dong-2-cot {
+    .two-col-row {
         grid-template-columns: 1fr;
         gap: 0;
     }

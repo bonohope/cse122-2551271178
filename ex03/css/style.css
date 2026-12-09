@@ -3,7 +3,7 @@
     --sea-light: #7ec8e3;        /* xanh biển nhạt (đầu gradient) */
     --sea-dark: #0a5c8a;         /* xanh biển đậm (cuối gradient) */
     --navy: #0b3d5c;             /* xanh đậm: tiêu đề, sapo, drop cap */
-    --card-bg: rgba(255, 255, 255, 0.95);
+    --card-bg: #FFFFFF;          /* thẻ trắng đặc theo đặc tả */
     --text-light: #FFFFFF;
     --text-body: #222222;
     --shadow: rgba(0, 0, 0, 0.45);

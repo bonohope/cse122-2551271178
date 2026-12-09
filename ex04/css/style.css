@@ -37,6 +37,7 @@ h1 span {
 .anh-banner {
     display: block;
     width: 100%;
+    height: auto;                /* giữ tỉ lệ theo width/height khai báo trong HTML */
     max-height: 280px;
     object-fit: cover;
     border-radius: 8px;

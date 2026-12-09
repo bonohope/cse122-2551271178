@@ -14,7 +14,7 @@ body {
     padding: 16px;
 }
 
-.khung {
+.wrapper {
     max-width: 1030px;
     margin: 0 auto;
     background: #FFFFFF;
@@ -32,7 +32,7 @@ header h1 {
     font-size: 26px;
 }
 
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 210px 1fr;
 }
@@ -43,7 +43,7 @@ nav {
     padding: 16px;
 }
 
-.nhan-menu {
+.menu-label {
     margin: 0 0 8px;
     color: #777777;
     font-size: 11px;
@@ -76,11 +76,11 @@ main {
     padding: 26px 22px;
 }
 
-.chuyen-muc {
+.category {
     margin-bottom: 8px;
 }
 
-.chuyen-muc h2 {
+.category h2 {
     margin: 0 0 6px;
     background: #1668C1;
     color: #FFFFFF;
@@ -90,7 +90,7 @@ main {
     border-radius: 3px;
 }
 
-.bai-viet {
+.post {
     display: grid;
     grid-template-columns: 1fr 140px;
     gap: 24px;
@@ -98,27 +98,27 @@ main {
     border-bottom: 1px dashed #E3E8EF;
 }
 
-.bai-viet h3 {
+.post h3 {
     margin: 0 0 6px;
     font-size: 15px;
 }
 
-.bai-viet h3 a {
+.post h3 a {
     color: #1668C1;
     text-decoration: none;
 }
 
-.bai-viet h3 a:hover {
+.post h3 a:hover {
     text-decoration: underline;
 }
 
-.bai-viet p {
+.post p {
     margin: 0;
     font-size: 13px;
     line-height: 1.7;
 }
 
-.bai-viet img {
+.post img {
     width: 140px;
     height: auto;
     border-radius: 4px;
@@ -145,7 +145,7 @@ main {
 }
 
 @media (max-width: 700px) {
-    .bo-cuc {
+    .layout {
         grid-template-columns: 1fr;
     }
 
@@ -154,12 +154,12 @@ main {
         border-bottom: 1px solid #E3E8EF;
     }
 
-    .bai-viet {
+    .post {
         grid-template-columns: 1fr 100px;
         gap: 14px;
     }
 
-    .bai-viet img {
+    .post img {
         width: 100px;
     }
 }

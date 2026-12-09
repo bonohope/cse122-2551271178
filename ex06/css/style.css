@@ -104,3 +104,19 @@ tbody tr:nth-child(even) {
     white-space: nowrap;
     border: 0;
 }
+
+/* ===== Chế độ nền tối (theo cài đặt hệ điều hành) ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #1C1914;          /* nền trang tối */
+        --text: #EDE6D6;             /* chữ sáng */
+        --row-odd: #29241C;          /* dòng lẻ tbody */
+        --row-even: #322B21;         /* dòng chẵn tbody */
+        --border: #4A4033;           /* đường kẻ giữa các dòng */
+    }
+
+    /* Ảnh gốc có nền trắng: bo góc nhẹ cho đỡ gắt trên nền tối */
+    .cot-anh img {
+        border-radius: 6px;
+    }
+}

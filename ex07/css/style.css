@@ -1,11 +1,23 @@
+/* ===== Biến màu dùng chung ===== */
+:root {
+    --brand-red: #C8102E;        /* đỏ thương hiệu: header, tiêu đề mục */
+    --brand-pink: #FBE3E8;       /* hồng nhạt: dải phụ */
+    --page-bg: #F2F2F2;
+    --card-bg: #FFFFFF;
+    --text: #222222;
+    --text-light: #FFFFFF;
+    --divider: #DDDDDD;          /* vạch chia dọc */
+    --shadow: rgba(0, 0, 0, 0.15);
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #F2F2F2;
-    color: #222222;
+    background: var(--page-bg);
+    color: var(--text);
     margin: 0;
     padding: 32px 16px;
 }
@@ -13,13 +25,13 @@ body {
 .khung-km {
     max-width: 860px;
     margin: 0 auto;
-    background: #FFFFFF;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    background: var(--card-bg);
+    box-shadow: 0 12px 30px var(--shadow);
 }
 
 header {
-    background: #C8102E;
-    color: #FFFFFF;
+    background: var(--brand-red);
+    color: var(--text-light);
     padding: 14px;
     text-align: center;
 }
@@ -30,8 +42,8 @@ header h1 {
 }
 
 .dai-phu {
-    background: #FBE3E8;
-    color: #C8102E;
+    background: var(--brand-pink);
+    color: var(--brand-red);
     font-weight: 700;
     padding: 7px;
     text-align: center;
@@ -47,7 +59,7 @@ header h1 {
 }
 
 .vach-doc {
-    background: #DDDDDD;
+    background: var(--divider);
 }
 
 .cot {
@@ -62,7 +74,7 @@ header h1 {
 }
 
 .tieu-de-muc {
-    color: #C8102E;
+    color: var(--brand-red);
     font-size: 17px;
     margin: 0 0 8px;
 }

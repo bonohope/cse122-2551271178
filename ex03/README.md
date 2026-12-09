@@ -1,6 +1,8 @@
 # ex03 – Vịnh Hạ Long, Kỳ quan thiên nhiên thế giới
 
-![Demo](docs/preview.png)
+| Chế độ sáng | Chế độ tối |
+|---|---|
+| ![Demo](docs/preview.png) | ![Demo dark mode](docs/preview-dark.png) |
 
 ## Giới thiệu
 
@@ -17,6 +19,8 @@ bài tập ex03 (môn CSE122).
 - Ảnh vịnh Hạ Long **float bên phải**, có khai báo `width`/`height`.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
 - Responsive: dưới 600px ảnh bỏ float, chiếm toàn chiều rộng.
+- **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
+  (`@media (prefers-color-scheme: dark)`); chế độ sáng giữ đúng màu theo đặc tả.
 
 ## Cấu trúc thư mục
 
@@ -29,7 +33,8 @@ ex03/
 ├── images/
 │   └── vinh-ha-long.jpg
 └── docs/
-    └── preview.png
+    ├── preview.png
+    └── preview-dark.png
 ```
 
 ## Cách chạy
@@ -46,7 +51,7 @@ Không cần cài thư viện hay công cụ build.
 ## Công nghệ
 
 - HTML5 ngữ nghĩa (`main`, `article`)
-- CSS3: biến CSS, `linear-gradient`, Flexbox, `float`, `::first-letter`, media query
+- CSS3: biến CSS, `linear-gradient`, Flexbox, `float`, `::first-letter`, media query, `prefers-color-scheme`
 
 ## Tác giả
 

@@ -126,4 +126,11 @@ p.than-bai::first-letter {
         max-width: 100%;
         margin: 0 0 16px;
     }
+
+    /* Drop cap nhỏ lại để luôn thẳng hàng trên màn hình hẹp */
+    p.than-bai::first-letter {
+        font-size: 2.4rem;
+        line-height: 0.9;
+        padding: 0.15rem 0.3rem 0 0;
+    }
 }

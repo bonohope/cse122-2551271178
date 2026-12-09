@@ -1,7 +1,16 @@
+/* ===== Biến màu dùng chung ===== */
+:root {
+    --primary-color: #1565C0;    /* xanh dương: tiêu đề h1, nền h2 */
+    --accent-color: #C62828;     /* đỏ: drop cap */
+    --bg-color: #ffffff;
+    --text-color: #222;
+    --text-light: #ffffff;
+}
+
 body {
     font-family: "Times New Roman", Times, serif;
-    background: #ffffff;
-    color: #222;
+    background: var(--bg-color);
+    color: var(--text-color);
     margin: 0;
     padding: 24px 16px;
 }
@@ -12,7 +21,7 @@ article {
 }
 
 h1 {
-    color: #1565C0;
+    color: var(--primary-color);
     font-size: 26px;
     text-align: center;
     text-transform: uppercase;
@@ -43,7 +52,7 @@ p {
 
 p::first-letter {
     float: left;
-    color: #C62828;
+    color: var(--accent-color);
     font-size: 3rem;
     font-weight: bold;
     line-height: 0.85;
@@ -51,8 +60,8 @@ p::first-letter {
 }
 
 h2 {
-    background: #1565C0;
-    color: #ffffff;
+    background: var(--primary-color);
+    color: var(--text-light);
     text-align: right;
     font-size: 15px;
     font-weight: normal;

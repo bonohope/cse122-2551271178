@@ -8,7 +8,8 @@
 }
 
 body {
-    font-family: "Times New Roman", Times, serif;
+    /* Giữ Times New Roman theo đề, thêm font dự phòng hỗ trợ tốt tiếng Việt */
+    font-family: "Times New Roman", Times, "Noto Serif", Georgia, serif;
     background: var(--bg-color);
     color: var(--text-color);
     margin: 0;

@@ -11,7 +11,8 @@ Repository chứa các bài tập HTML/CSS của môn **CSE122**.
 | ex03 | Bài viết "Vịnh Hạ Long" | [ex03/](ex03/) |
 | ex04 | Bài viết "Đà Nẵng – thành phố đáng sống" | [ex04/](ex04/) |
 | ex05 | Công ty Hoa tươi Nhân Ái | [ex05/](ex05/) |
-| ex06 – ex11 | Các bài tập tiếp theo | `ex06/` … `ex11/` |
+| ex06 | Các món ngon Hà Nội | [ex06/](ex06/) |
+| ex07 – ex11 | Các bài tập tiếp theo | `ex07/` … `ex11/` |
 
 Mỗi bài nằm trong thư mục riêng, gồm `index.html`, `css/style.css` và thư mục ảnh
 (nếu có). Bài nào có README riêng thì xem trong thư mục của bài đó.

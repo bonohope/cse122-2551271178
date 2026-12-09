@@ -151,3 +151,17 @@ body {
         padding: 24px 20px;
     }
 }
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0F131A;
+        --card-bg: #182029;          /* thẻ CV tối */
+        --text: #E2E8F0;
+        --primary-text: #7DB3F5;     /* xanh sáng cho tiêu đề mục, liên kết */
+        --border: #2A3644;
+        --chip-bg: #1F3554;          /* chip kỹ năng xanh trầm */
+        --chip-text: #CFE2FA;
+        --shadow: rgba(0, 0, 0, 0.6);
+    }
+}

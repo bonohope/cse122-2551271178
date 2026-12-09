@@ -8,7 +8,8 @@ Repository chứa các bài tập HTML/CSS của môn **CSE122**.
 |-----|----------|---------|
 | ex01 | Bài thơ "Bốn Mùa" | [ex01/](ex01/) |
 | ex02 | Quảng cáo "Hành trình Trung Hoa" | [ex02/](ex02/) |
-| ex03 – ex11 | Các bài tập tiếp theo | `ex03/` … `ex11/` |
+| ex03 | Bài viết "Vịnh Hạ Long" | [ex03/](ex03/) |
+| ex04 – ex11 | Các bài tập tiếp theo | `ex04/` … `ex11/` |
 
 Mỗi bài nằm trong thư mục riêng, gồm `index.html`, `css/style.css` và thư mục ảnh
 (nếu có). Bài nào có README riêng thì xem trong thư mục của bài đó.

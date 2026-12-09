@@ -155,3 +155,20 @@ textarea {
         gap: 0;
     }
 }
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;          /* checkbox, select... của trình duyệt cũng chuyển tối */
+        --page-bg: #0F1419;
+        --card-bg: #172026;          /* thẻ form tối */
+        --input-bg: #0F1A20;         /* ô nhập tối hơn thẻ một chút */
+        --text: #E5E7EB;
+        --label: #CBD5E1;
+        --border: #334155;
+        --muted: #2A3441;            /* nút Nhập lại */
+        --muted-hover: #364152;
+        --focus-ring: rgba(45, 212, 191, 0.25);
+        --shadow: rgba(0, 0, 0, 0.6);
+    }
+}

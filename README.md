@@ -15,7 +15,8 @@ Repository chứa các bài tập HTML/CSS của môn **CSE122**.
 | ex07 | Khuyến mãi dầu gội Double Rich | [ex07/](ex07/) |
 | ex08 | Cổng thông tin "Ai? Cái gì? Ở đâu? …" | [ex08/](ex08/) |
 | ex09 | CV Online – Hồ sơ cá nhân | [ex09/](ex09/) |
-| ex10 – ex11 | Các bài tập tiếp theo | `ex10/` … `ex11/` |
+| ex10 | Biểu mẫu "Liên hệ với chúng tôi" | [ex10/](ex10/) |
+| ex11 | Bài tập tiếp theo | `ex11/` |
 
 Mỗi bài nằm trong thư mục riêng, gồm `index.html`, `css/style.css` và thư mục ảnh
 (nếu có). Bài nào có README riêng thì xem trong thư mục của bài đó.

@@ -1,6 +1,7 @@
 /* ===== Biến màu dùng chung ===== */
 :root {
     --primary: #1668C1;          /* xanh: tiêu đề, menu, nền tiêu đề chuyên mục */
+    --primary-text: var(--primary); /* màu chữ xanh: tiêu đề, liên kết */
     --page-bg: #E9EDF3;          /* nền trang */
     --card-bg: #FFFFFF;          /* nền khung nội dung */
     --nav-bg: #F7F9FC;           /* nền menu dọc */
@@ -40,7 +41,7 @@ header {
 
 header h1 {
     margin: 0;
-    color: var(--primary);
+    color: var(--primary-text);
     font-size: 26px;
 }
 
@@ -75,7 +76,7 @@ nav li {
 }
 
 nav a {
-    color: var(--primary);
+    color: var(--primary-text);
     text-decoration: none;
     font-size: 16px;
 }
@@ -116,7 +117,7 @@ main {
 }
 
 .post h3 a {
-    color: var(--primary);
+    color: var(--primary-text);
     text-decoration: none;
 }
 
@@ -144,7 +145,7 @@ main {
 }
 
 .back-to-top a {
-    color: var(--primary);
+    color: var(--primary-text);
     text-decoration: none;
 }
 
@@ -187,5 +188,18 @@ main {
 
     .post img {
         width: 100px;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0F1217;
+        --card-bg: #181C22;
+        --nav-bg: #1F242C;
+        --border: #2E3540;
+        --text: #E3E7ED;
+        --muted: #9AA3AF;
+        --primary-text: #6FA8F0;     /* xanh sáng cho dễ đọc trên nền tối */
     }
 }

@@ -3,6 +3,7 @@
     --sea-light: #7ec8e3;        /* xanh biển nhạt (đầu gradient) */
     --sea-dark: #0a5c8a;         /* xanh biển đậm (cuối gradient) */
     --navy: #0b3d5c;             /* xanh đậm: tiêu đề, sapo, drop cap */
+    --accent: var(--navy);       /* màu chữ tiêu đề và drop cap */
     --card-bg: #FFFFFF;          /* thẻ trắng đặc theo đặc tả */
     --text-light: #FFFFFF;
     --text-body: #222222;
@@ -51,7 +52,7 @@ main {
 .bai-viet h1 {
     margin: 0 0 20px;
     font-size: 30px;
-    color: var(--navy);
+    color: var(--accent);
     text-align: center;
 }
 
@@ -95,7 +96,7 @@ p.than-bai::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
-    color: var(--navy);
+    color: var(--accent);
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
 }
@@ -132,5 +133,18 @@ p.than-bai::first-letter {
         font-size: 2.4rem;
         line-height: 0.9;
         padding: 0.15rem 0.3rem 0 0;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --sea-light: #0e3a52;        /* biển đêm */
+        --sea-dark: #03121c;
+        --card-bg: #16212a;          /* khung bài viết tối */
+        --text-body: #DCE6EC;        /* chữ thân bài sáng */
+        --accent: #7ec8e3;           /* tiêu đề, drop cap: xanh biển sáng */
+        --navy: #0f4c73;             /* nền sapo sáng hơn để nổi trên khung tối */
+        --shadow: rgba(0, 0, 0, 0.7);
     }
 }

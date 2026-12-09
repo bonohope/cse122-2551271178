@@ -53,13 +53,27 @@ body {
     opacity: 0.9;
 }
 
+/* Khối liên hệ: thẻ address mặc định in nghiêng nên đặt lại font-style */
 .lien-he {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+    font-style: normal;
     text-align: left;
     font-size: 14px;
     line-height: 2.1;
+}
+
+.lien-he ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lien-he a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.lien-he a:hover {
+    text-decoration: underline;
 }
 
 .cot-phai {

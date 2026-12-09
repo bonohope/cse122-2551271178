@@ -16,10 +16,10 @@ Repository chứa các bài tập HTML/CSS của môn **CSE122**.
 | ex08 | Cổng thông tin "Ai? Cái gì? Ở đâu? …" | [ex08/](ex08/) |
 | ex09 | CV Online – Hồ sơ cá nhân | [ex09/](ex09/) |
 | ex10 | Biểu mẫu "Liên hệ với chúng tôi" | [ex10/](ex10/) |
-| ex11 | Bài tập tiếp theo | `ex11/` |
+| ex11 | Thư viện ảnh Việt Nam | [ex11/](ex11/) |
 
 Mỗi bài nằm trong thư mục riêng, gồm `index.html`, `css/style.css` và thư mục ảnh
-(nếu có). Bài nào có README riêng thì xem trong thư mục của bài đó.
+(nếu có). Mỗi bài đều có README riêng trong thư mục của bài.
 
 ## Cách chạy
 

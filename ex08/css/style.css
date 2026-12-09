@@ -124,6 +124,26 @@ main {
     border-radius: 4px;
 }
 
+/* Liên kết "Về đầu trang" cuối mỗi chuyên mục */
+.back-to-top {
+    margin: 10px 0 18px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.back-to-top a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.back-to-top a::before {
+    content: "\2191\00a0";   /* mũi tên lên + khoảng trắng */
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}
+
 @media (max-width: 700px) {
     .bo-cuc {
         grid-template-columns: 1fr;

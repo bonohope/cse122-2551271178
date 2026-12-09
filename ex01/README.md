@@ -1,6 +1,8 @@
 # ex01 – Bài thơ "Bốn Mùa"
 
-![Demo](assets/demo.png)
+| Chế độ sáng | Chế độ tối |
+|---|---|
+| ![Demo](assets/demo.png) | ![Demo dark mode](assets/demo-dark.png) |
 
 ## Description
 
@@ -15,6 +17,8 @@ theo đúng đặc tả thiết kế của bài tập ex01 (môn CSE122).
 - Hai đường kẻ ngang rộng **55%** chiều ngang khung, màu `#0033CC`.
 - Mỗi khổ thơ là một `<section>` có `aria-label` để tăng ngữ nghĩa và khả năng tiếp cận.
 - Responsive: có `@media` cho màn hình dưới 600px và dưới 360px (thu nhỏ cỡ chữ, padding).
+- **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
+  (`@media (prefers-color-scheme: dark)`); chế độ sáng giữ đúng màu theo đặc tả.
 
 ## Cấu trúc thư mục
 
@@ -23,7 +27,8 @@ ex01/
 ├── index.html
 ├── README.md
 ├── assets/
-│   └── demo.png
+│   ├── demo.png
+│   └── demo-dark.png
 └── css/
     └── style.css
 ```
@@ -43,7 +48,7 @@ Không cần cài đặt thư viện hay công cụ build nào.
 ## Công nghệ
 
 - HTML5 (semantic: `main`, `article`, `section`)
-- CSS3 (CSS variables, Flexbox, Media queries)
+- CSS3 (CSS variables, Flexbox, Media queries, `prefers-color-scheme`)
 
 ## Author
 

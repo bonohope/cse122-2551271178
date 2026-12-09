@@ -44,14 +44,12 @@ h1 {
     display: block;
     width: 100%;
     height: auto;
-    mix-blend-mode: multiply;
 }
 
 table {
     width: 100%;
     background: var(--row-odd);
     border-collapse: collapse;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 th,

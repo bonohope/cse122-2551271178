@@ -131,6 +131,17 @@ body {
     color: var(--primary-text);
 }
 
+/* Viền rõ ràng khi di chuyển bằng bàn phím (Tab) */
+.cot-phai a:focus-visible {
+    outline: 2px solid var(--primary-text);
+    outline-offset: 2px;
+}
+
+.lien-he a:focus-visible {
+    outline: 2px solid var(--text-light);
+    outline-offset: 2px;
+}
+
 @media (max-width: 640px) {
     .the-cv {
         grid-template-columns: 1fr;

@@ -1,11 +1,20 @@
+/* ===== Biến màu dùng chung ===== */
+:root {
+    --primary: #C2185B;          /* hồng đậm: tiêu đề h1 */
+    --pink: #FFC0CB;             /* hồng nhạt: nền nhãn mục */
+    --link: #0000EE;             /* xanh liên kết: dòng bản quyền */
+    --bg: #ffffff;
+    --text: #222222;
+    --label-text: #000000;
+}
 * {
     box-sizing: border-box;
 }
 
 body {
     font-family: "Times New Roman", Times, serif;
-    background: #ffffff;
-    color: #222222;
+    background: var(--bg);
+    color: var(--text);
     margin: 0;
     padding: 32px 16px;
 }
@@ -16,7 +25,7 @@ body {
 }
 
 h1 {
-    color: #C2185B;
+    color: var(--primary);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px;
@@ -37,8 +46,8 @@ h1 {
 
 .nhan-muc {
     display: inline-block;
-    background: #FFC0CB;
-    color: #000000;
+    background: var(--pink);
+    color: var(--label-text);
     font-weight: bold;
     font-size: 16px;
     padding: 4px 10px;
@@ -60,7 +69,7 @@ h1 {
 }
 
 .ban-quyen {
-    color: #0000EE;
+    color: var(--link);
     text-decoration: underline;
     text-align: center;
     margin: 12px 0 0;

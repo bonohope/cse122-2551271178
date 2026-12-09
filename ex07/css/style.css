@@ -29,19 +29,21 @@ body {
     box-shadow: 0 12px 30px var(--shadow);
 }
 
+/* Header nhóm tiêu đề chính (h1) và dải phụ */
 header {
-    background: var(--brand-red);
-    color: var(--text-light);
-    padding: 14px;
     text-align: center;
 }
 
 header h1 {
     margin: 0;
+    padding: 14px;
     font-size: 24px;
+    background: var(--brand-red);
+    color: var(--text-light);
 }
 
 .dai-phu {
+    margin: 0;
     background: var(--brand-pink);
     color: var(--brand-red);
     font-weight: 700;

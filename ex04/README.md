@@ -22,6 +22,7 @@ theo đặc tả bài tập ex04 (môn CSE122).
 ```
 ex04/
 ├── index.html
+├── bai04.html        # cùng nội dung với index.html
 ├── README.md
 ├── css/
 │   └── style.css
@@ -42,7 +43,7 @@ Không cần cài thư viện hay công cụ build.
 ## Usage
 
 1. Mở thư mục `ex04/`.
-2. Mở `index.html` bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
+2. Mở `index.html` (hoặc `bai04.html`) bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
    extension **Live Server** trong VS Code.
 3. Rê chuột vào ảnh banner để xem hiệu ứng phóng to.
 

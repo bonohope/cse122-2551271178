@@ -63,6 +63,45 @@ figcaption {
     font-size: 14px;
 }
 
+/* ===== Hiệu ứng khi rê chuột / focus bàn phím ===== */
+figure {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+figure:hover,
+figure:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px var(--shadow);
+}
+
+/* Liên kết bọc ảnh: giữ phần ảnh phóng to nằm gọn trong khung */
+.anh-link {
+    display: block;
+    overflow: hidden;
+}
+
+figure img {
+    transition: transform 0.35s ease;
+}
+
+figure:hover img,
+figure:focus-within img {
+    transform: scale(1.05);
+}
+
+.anh-link:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -3px;
+}
+
+/* Tắt chuyển động cho người dùng bật "giảm chuyển động" trong hệ điều hành */
+@media (prefers-reduced-motion: reduce) {
+    figure,
+    figure img {
+        transition: none;
+    }
+}
+
 @media (max-width: 760px) {
     .luoi-anh {
         grid-template-columns: repeat(2, 1fr);

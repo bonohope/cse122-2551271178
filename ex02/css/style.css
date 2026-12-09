@@ -52,7 +52,7 @@ body {
 /* ===== Ảnh Trường Thành nổi bên phải ===== */
 .anh-noi {
     float: right;
-    width: 260px;
+    width: clamp(200px, 30vw, 300px);   /* co giãn mượt giữa tablet và desktop */
     max-width: 100%;
     height: auto;
     margin: 0 0 14px 18px;

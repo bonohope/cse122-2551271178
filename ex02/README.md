@@ -1,6 +1,8 @@
 # ex02 – Quảng cáo "Hành trình Trung Hoa"
 
-![Demo](screenshots/demo.png)
+| Chế độ sáng | Chế độ tối |
+|---|---|
+| ![Demo](screenshots/demo.png) | ![Demo dark mode](screenshots/demo-dark.png) |
 
 ## Giới thiệu
 
@@ -15,7 +17,11 @@ HTML5 và CSS3 theo đặc tả bài tập ex02 (môn CSE122).
 - Ảnh Vạn Lý Trường Thành **float bên phải**, viền trắng; chiều rộng co giãn bằng
   `clamp(200px, 30vw, 300px)`, có khai báo `width`/`height` để tránh nhảy bố cục.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
+- Đoạn văn có **bóng chữ** nhẹ để bù độ tương phản thấp của chữ trắng trên nền vàng.
+- Footer ghi tên công ty, ngăn cách bằng đường kẻ trắng mảnh.
 - Responsive: dưới 600px ảnh bỏ float, nằm giữa phía trên đoạn văn.
+- **Dark mode**: khi hệ điều hành bật chế độ tối, chỉ nền trang chuyển sang tối; khung
+  vàng, chữ trắng vẫn giữ đúng đặc tả.
 
 ## Cấu trúc thư mục
 
@@ -28,7 +34,8 @@ ex02/
 ├── images/
 │   └── greatwall.jpg
 └── screenshots/
-    └── demo.png
+    ├── demo.png
+    └── demo-dark.png
 ```
 
 ## Cách chạy
@@ -45,8 +52,9 @@ Không cần cài thư viện hay công cụ build.
 
 ## Công nghệ
 
-- HTML5 ngữ nghĩa (`main`, `article`)
-- CSS3: biến CSS, `linear-gradient`, `float`, `clamp()`, media query
+- HTML5 ngữ nghĩa (`main`, `article`, `footer`)
+- CSS3: biến CSS, `linear-gradient`, `float`, `clamp()`, `text-shadow`, media query,
+  `prefers-color-scheme`
 
 ## Tác giả
 

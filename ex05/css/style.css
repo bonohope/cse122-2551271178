@@ -38,14 +38,26 @@ h1 {
     align-items: center;
 }
 
+.left-column {
+    margin: 0;                   /* bỏ lề mặc định của figure */
+    text-align: center;
+}
+
 .left-column img {
     display: block;
     width: 100%;
     height: auto;
 }
 
+.left-column figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--primary);
+}
+
 .section-label {
-    display: inline-block;
+    display: block;              /* dải nền hồng trải hết chiều ngang cột phải */
     background: var(--pink);
     color: var(--label-text);
     font-weight: bold;
@@ -83,5 +95,15 @@ h1 {
     .left-column img {
         max-width: 220px;
         margin: 0 auto;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #141215;
+        --text: #E8E3E6;
+        --primary: #F06292;          /* hồng sáng hơn cho dễ đọc trên nền tối */
+        --link: #8AB4F8;             /* xanh liên kết sáng hơn */
     }
 }

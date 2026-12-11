@@ -15,6 +15,8 @@ theo đúng đặc tả thiết kế của bài tập ex01 (môn CSE122).
 - Tiêu đề **BỐN MÙA** in hoa, chữ đỏ `#D40000` trên nền hồng `#FFD9E6`.
 - Khổ 1 và khổ 3 màu xanh `#0033CC`; khổ 2 màu đỏ `#D40000`; chữ nghiêng, căn giữa.
 - Hai đường kẻ ngang rộng **55%** chiều ngang khung, màu `#0033CC`.
+- Dải nền hồng của tiêu đề tràn sát viền trên, trái, phải của khung thơ.
+- Có favicon (`assets/favicon.svg`) và các thẻ Open Graph.
 - Mỗi khổ thơ là một `<section>` có `aria-label` để tăng ngữ nghĩa và khả năng tiếp cận.
 - Responsive: có `@media` cho màn hình dưới 600px và dưới 360px (thu nhỏ cỡ chữ, padding).
 - **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
@@ -28,7 +30,8 @@ ex01/
 ├── README.md
 ├── assets/
 │   ├── demo.png
-│   └── demo-dark.png
+│   ├── demo-dark.png
+│   └── favicon.svg
 └── css/
     └── style.css
 ```

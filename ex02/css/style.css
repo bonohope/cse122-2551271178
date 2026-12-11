@@ -67,10 +67,27 @@ body {
     line-height: 1.7;
     color: var(--text-light);
     text-align: justify;
+    /* Chữ trắng trên nền vàng có tương phản thấp: thêm bóng chữ để dễ đọc hơn */
+    text-shadow: 0 1px 2px var(--text-shadow);
 }
 
-.banner p:last-child {
+.banner > p:last-of-type {
     margin-bottom: 0;
+}
+
+/* ===== Footer: tên công ty ===== */
+.banner-footer {
+    clear: both;                 /* nằm dưới ảnh float */
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.banner .banner-footer p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
 }
 
 /* ===== Màn hình nhỏ (điện thoại) ===== */
@@ -87,15 +104,18 @@ body {
         font-size: 22px;
     }
 
-    .banner p {
-        font-size: 16px;
-    }
-
     .anh-noi {
         float: none;
         display: block;
         width: 100%;
         max-width: 320px;
         margin: 0 auto 16px;
+    }
+}
+
+/* ===== Dark mode: chỉ đổi nền trang, khung vàng giữ đúng đặc tả ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #15171C;
     }
 }

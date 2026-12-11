@@ -19,7 +19,10 @@ CSS3 theo đặc tả bài tập ex09 (môn CSE122).
   `<section>` với tiêu đề `<h2>`.
 - Kỹ năng hiển thị dạng **chip bo tròn**.
 - Liên kết có viền `:focus-visible` rõ ràng khi di chuyển bằng bàn phím.
-- Có meta description và thẻ Open Graph.
+- Có meta description, thẻ Open Graph (kèm `og:image`, `og:url`) và favicon.
+- Emoji trang trí có `aria-hidden="true"`; avatar có `role="img"` và `aria-label`.
+- Có liên kết **"Bỏ qua đến nội dung chính"** (skip link) hiện ra khi nhấn Tab.
+- Có giao diện riêng khi **in / xuất PDF** (`@media print`).
 - Màu sắc khai báo bằng biến CSS trong `:root`.
 - Responsive: dưới 640px hai cột xếp chồng thành một cột.
 - **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối

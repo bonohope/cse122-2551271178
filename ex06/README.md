@@ -1,8 +1,6 @@
 # ex06 – Các món ngon Hà Nội
 
-| Chế độ sáng | Chế độ tối |
-|---|---|
-| ![Demo](screenshots/demo.png) | ![Demo dark mode](screenshots/demo-dark.png) |
+![Demo](screenshots/demo.png)
 
 ## Description
 
@@ -20,8 +18,6 @@ theo đặc tả bài tập ex06 (môn CSE122).
   hỗ trợ trình đọc màn hình.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
 - Responsive: dưới 600px bố cục chuyển thành 1 cột.
-- **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
-  (`@media (prefers-color-scheme: dark)`), chỉ cần đổi giá trị biến màu.
 
 ## Cấu trúc thư mục
 
@@ -34,26 +30,27 @@ ex06/
 ├── images/
 │   └── bat.gif
 └── screenshots/
-    ├── demo.png
-    └── demo-dark.png
+    └── demo.png
+```
+
+## Installation
+
+Không cần cài đặt thư viện hay công cụ build. Chỉ cần tải mã nguồn về máy:
+
+```bash
+git clone https://github.com/bonohope/cse122-2551271178.git
 ```
 
 ## Usage
 
-1. Clone repository:
-   ```bash
-   git clone https://github.com/bonohope/cse122-2551271178.git
-   ```
-2. Mở thư mục `ex06/`.
-3. Mở `index.html` bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
+1. Mở thư mục `ex06/`.
+2. Mở `index.html` bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
    extension **Live Server** trong VS Code.
-
-Không cần cài thư viện hay công cụ build.
 
 ## Công nghệ
 
 - HTML5: `table`, `thead`, `tbody`, `caption`, `th scope`
-- CSS3: biến CSS, CSS Grid, `:nth-child()`, media query, `prefers-color-scheme`
+- CSS3: biến CSS, CSS Grid, `:nth-child()`, media query
 
 ## Author / Contact
 

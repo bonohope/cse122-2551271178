@@ -17,6 +17,8 @@ Trang **thư viện ảnh 6 danh thắng Việt Nam**, minh hoạ cặp thẻ `<
   `width`/`height` để tránh nhảy bố cục khi tải.
 - Rê chuột hoặc focus bằng bàn phím (Tab): thẻ nâng nhẹ, ảnh phóng to nhẹ, liên kết có
   viền xanh `:focus-visible`. Bấm vào ảnh để mở ảnh gốc ở tab mới.
+- Liên kết ảnh có `aria-label` "Mở ảnh gốc: …"; 3 ảnh hàng dưới dùng `loading="lazy"`.
+- Trang có `header` (tiêu đề, mô tả) và `footer` (bản quyền) bao ngoài phần `main`.
 - Tôn trọng tuỳ chọn "giảm chuyển động" (`prefers-reduced-motion`) của hệ điều hành.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
 - Responsive: dưới 760px còn 2 cột, dưới 480px còn 1 cột.
@@ -51,11 +53,13 @@ ex11/
    extension **Live Server** trong VS Code.
 4. Rê chuột lên ảnh hoặc nhấn Tab để xem hiệu ứng; bấm ảnh để xem ảnh gốc.
 
+**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex11/
+
 Không cần cài thư viện hay công cụ build.
 
 ## Công nghệ
 
-- HTML5: `main`, `figure`, `figcaption`
+- HTML5: `header`, `main`, `footer`, `figure`, `figcaption`
 - CSS3: biến CSS, CSS Grid, `object-fit`, `transform`, `transition`, `:focus-within`,
   `:focus-visible`, media query, `prefers-reduced-motion`
 

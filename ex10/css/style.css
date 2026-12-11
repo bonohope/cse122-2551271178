@@ -13,6 +13,8 @@
     --border: #CBD5E1;           /* viền ô nhập */
     --focus-ring: rgba(15, 118, 110, 0.15);
     --shadow: rgba(0, 0, 0, 0.12);
+    --status-bg: #e6f4f2;        /* nền thông báo gửi thành công */
+    --status-text: #0b5e58;
 }
 
 * {
@@ -36,24 +38,24 @@ body {
     box-shadow: 0 12px 30px var(--shadow);
 }
 
-header {
+.form-header {
     background: var(--primary);
     color: var(--text-light);
     padding: 20px 26px;
 }
 
-header h1 {
+.form-header h1 {
     margin: 0 0 6px;
     font-size: 26px;
 }
 
-header p {
+.form-header p {
     margin: 0;
     font-size: 15px;
     opacity: 0.9;
 }
 
-form {
+.contact-form {
     padding: 22px 26px 26px;
 }
 
@@ -90,7 +92,7 @@ textarea {
     border-radius: 6px;
 }
 
-input:focus,
+.field input:focus,
 select:focus,
 textarea:focus {
     outline: none;
@@ -100,6 +102,34 @@ textarea:focus {
 
 textarea {
     resize: vertical;
+}
+
+/* Dòng gợi ý dưới ô nhập */
+.field-hint {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--label);
+}
+
+/* Checkbox: viền focus gọn khi dùng bàn phím, không dùng vầng sáng của ô nhập */
+.consent-row input:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Thông báo sau khi gửi */
+.form-status {
+    margin: 0 0 16px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background: var(--status-bg);
+    color: var(--status-text);
+    font-size: 14px;
+}
+
+.form-status[hidden] {
+    display: none;
 }
 
 .consent-row {
@@ -170,5 +200,7 @@ textarea {
         --muted-hover: #364152;
         --focus-ring: rgba(45, 212, 191, 0.25);
         --shadow: rgba(0, 0, 0, 0.6);
+        --status-bg: #12332f;
+        --status-text: #a7f3d0;
     }
 }

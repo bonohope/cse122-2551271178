@@ -18,6 +18,9 @@ bài tập ex03 (môn CSE122).
 - **Drop cap** chữ cái đầu đoạn thân bài cỡ 3rem (2.4rem trên màn hình nhỏ).
 - Ảnh vịnh Hạ Long **float bên phải**, có khai báo `width`/`height`.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
+- Tiêu đề nằm trong `<header>`, cuối bài có `<footer>` ghi nguồn tham khảo.
+- Ảnh có `alt` mô tả chi tiết; `width`/`height` khai báo đúng kích thước thật (510×387).
+- Tên class dùng tiếng Anh: `article-card`, `lead`, `float-img`, `body-text`.
 - Responsive: dưới 600px ảnh bỏ float, chiếm toàn chiều rộng.
 - **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
   (`@media (prefers-color-scheme: dark)`); chế độ sáng giữ đúng màu theo đặc tả.
@@ -50,7 +53,7 @@ Không cần cài thư viện hay công cụ build.
 
 ## Công nghệ
 
-- HTML5 ngữ nghĩa (`main`, `article`)
+- HTML5 ngữ nghĩa (`main`, `article`, `header`, `footer`)
 - CSS3: biến CSS, `linear-gradient`, Flexbox, `float`, `::first-letter`, media query, `prefers-color-scheme`
 
 ## Tác giả

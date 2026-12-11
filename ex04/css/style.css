@@ -5,6 +5,8 @@
     --bg-color: #ffffff;
     --text-color: #222;
     --text-light: #ffffff;
+    --border-color: #e0e0e0;     /* đường kẻ trên footer */
+    --muted-color: #666666;      /* chữ phụ ở footer */
 }
 
 body {
@@ -39,7 +41,7 @@ h1 span {
     display: block;
     width: 100%;
     height: auto;                /* giữ tỉ lệ theo width/height khai báo trong HTML */
-    max-height: 280px;
+    aspect-ratio: 760 / 280;    /* giữ dải ảnh cùng tỉ lệ trên mọi màn hình */
     object-fit: cover;
     border-radius: 8px;
     margin: 16px 0;
@@ -59,7 +61,7 @@ p {
     margin: 16px 0;
 }
 
-p::first-letter {
+section p::first-letter {
     float: left;
     color: var(--accent-color);
     font-size: 3rem;
@@ -78,6 +80,20 @@ h2 {
     margin: 24px 0;
 }
 
+/* ===== Footer ===== */
+.page-footer {
+    margin-top: 28px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 13px;
+    text-align: center;
+    color: var(--muted-color);
+}
+
 /* ===== Màn hình nhỏ (điện thoại) ===== */
 @media (max-width: 600px) {
     body {
@@ -89,7 +105,7 @@ h2 {
     }
 
     .anh-banner {
-        max-height: 200px;
+        aspect-ratio: 16 / 9;       /* màn hình hẹp: ảnh cao hơn để không bị cắt quá nhiều */
     }
 
     p {
@@ -98,7 +114,7 @@ h2 {
     }
 
     /* Drop cap nhỏ lại để không chồng dòng trên màn hình hẹp */
-    p::first-letter {
+    section p::first-letter {
         font-size: 2.4rem;
         line-height: 0.9;
         padding: 0.15rem 0.3rem 0 0;
@@ -106,5 +122,15 @@ h2 {
 
     h2 {
         padding: 8px 12px;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #121417;
+        --text-color: #E4E6EB;
+        --border-color: #2f343b;
+        --muted-color: #9aa0a6;
     }
 }

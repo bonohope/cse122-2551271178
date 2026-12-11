@@ -56,7 +56,8 @@ Không cần cài thư viện hay công cụ build.
 
 ## Công nghệ
 
-- HTML5 ngữ nghĩa: `article`, `header`, `section`, `footer`
+- HTML5 ngữ nghĩa: `main`, `article`, `header`, `section`, `footer`; các section có
+  `aria-label` / `aria-labelledby` hỗ trợ trình đọc màn hình
 - CSS3: biến CSS, CSS Grid, `float`, `::before`, media query, `prefers-color-scheme`
 
 ## Tác giả

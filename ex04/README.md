@@ -1,6 +1,8 @@
 # ex04 – Đà Nẵng, thành phố đáng sống
 
-![Demo](screenshots/demo.png)
+| Chế độ sáng | Chế độ tối |
+|---|---|
+| ![Demo](screenshots/demo.png) | ![Demo dark mode](screenshots/demo-dark.png) |
 
 ## Description
 
@@ -10,26 +12,30 @@ theo đặc tả bài tập ex04 (môn CSE122).
 Đặc điểm giao diện:
 
 - Tiêu đề h1 viết hoa, màu xanh dương `#1565C0`, phụ đề xuống dòng nhỏ hơn.
-- Ảnh banner toàn chiều rộng, cao tối đa 280px (`object-fit: cover`), bo góc.
+- Ảnh banner toàn chiều rộng, tỉ lệ cố định bằng `aspect-ratio` (cao khoảng 280px trên
+  máy tính), `object-fit: cover`, bo góc.
 - Hiệu ứng **`transform: scale(1.02)`** khi rê chuột vào ảnh, có `transition` mượt.
 - **Drop cap** chữ cái đầu mỗi đoạn màu đỏ `#C62828`, cỡ 3rem (2.4rem trên mobile).
 - Tiêu đề h2 nền xanh dương, chữ trắng, căn phải.
 - Màu sắc khai báo bằng biến CSS trong `:root`.
+- HTML ngữ nghĩa: `header` cho tiêu đề, mỗi phần nội dung là một `section`, `footer` cuối bài.
 - Responsive: media query cho màn hình dưới 600px.
+- **Dark mode**: tự chuyển sang nền tối khi hệ điều hành/trình duyệt bật chế độ tối
+  (`@media (prefers-color-scheme: dark)`); chế độ sáng giữ đúng màu theo đặc tả.
 
 ## Cấu trúc thư mục
 
 ```
 ex04/
 ├── index.html
-├── bai04.html        # cùng nội dung với index.html
 ├── README.md
 ├── css/
 │   └── style.css
 ├── images/
 │   └── da-nang.jpg
 └── screenshots/
-    └── demo.png
+    ├── demo.png
+    └── demo-dark.png
 ```
 
 ## Installation
@@ -43,13 +49,15 @@ Không cần cài thư viện hay công cụ build.
 ## Usage
 
 1. Mở thư mục `ex04/`.
-2. Mở `index.html` (hoặc `bai04.html`) bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
+2. Mở `index.html` bằng trình duyệt (Chrome, Edge, Firefox...) hoặc dùng
    extension **Live Server** trong VS Code.
 3. Rê chuột vào ảnh banner để xem hiệu ứng phóng to.
 
+**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex04/
+
 ## Công nghệ
 
-- HTML5 ngữ nghĩa (`main`, `article`)
+- HTML5 ngữ nghĩa (`main`, `article`, `header`, `section`, `footer`)
 - CSS3: biến CSS, `object-fit`, `::first-letter`, `transform`, `transition`, media query
 
 ## Author / Contact

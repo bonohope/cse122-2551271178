@@ -1,0 +1,22 @@
+{
+  "name": "cse122-2551271178",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập HTML/CSS môn CSE122 (ex01–ex11)",
+  "author": "Nguyễn Tuấn Long",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "npx serve .",
+    "ex01": "npx serve ex01",
+    "ex02": "npx serve ex02",
+    "ex03": "npx serve ex03",
+    "ex04": "npx serve ex04",
+    "ex05": "npx serve ex05",
+    "ex06": "npx serve ex06",
+    "ex07": "npx serve ex07",
+    "ex08": "npx serve ex08",
+    "ex09": "npx serve ex09",
+    "ex10": "npx serve ex10",
+    "ex11": "npx serve ex11"
+  }
+}

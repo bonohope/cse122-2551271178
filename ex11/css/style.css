@@ -102,6 +102,21 @@ figure:focus-within img {
     }
 }
 
+/* ===== Footer ===== */
+.site-footer {
+    max-width: 1000px;
+    margin: 28px auto 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--card-bg);
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
 @media (max-width: 760px) {
     .luoi-anh {
         grid-template-columns: repeat(2, 1fr);

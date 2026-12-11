@@ -8,6 +8,8 @@
     --text-light: #FFFFFF;
     --text-body: #222222;
     --shadow: rgba(0, 0, 0, 0.45);
+    --muted: #5b6b78;            /* chữ phụ ở footer */
+    --border-soft: #e3e9ee;      /* đường kẻ trên footer */
 }
 
 /* ===== Thiết lập chung ===== */
@@ -38,7 +40,7 @@ main {
 }
 
 /* ===== Khung bài viết ===== */
-.bai-viet {
+.article-card {
     max-width: 820px;
     margin: 0 auto;
     padding: 28px;
@@ -49,7 +51,7 @@ main {
 }
 
 /* ===== Tiêu đề ===== */
-.bai-viet h1 {
+.article-card h1 {
     margin: 0 0 20px;
     font-size: 30px;
     color: var(--accent);
@@ -57,7 +59,7 @@ main {
 }
 
 /* ===== Đoạn dẫn nhập (Sapo) ===== */
-.sapo {
+.lead {
     margin: 0 0 20px;
     padding: 14px 18px;
     background: var(--navy);
@@ -69,7 +71,7 @@ main {
 }
 
 /* ===== Ảnh nổi bên phải ===== */
-.anh-noi {
+.float-img {
     float: right;
     width: 330px;
     max-width: 45%;
@@ -79,7 +81,7 @@ main {
 }
 
 /* ===== Hai đoạn thân bài ===== */
-.than-bai {
+.body-text {
     margin: 0 0 16px;
     font-size: 17px;
     line-height: 1.8;
@@ -87,12 +89,12 @@ main {
     text-align: justify;
 }
 
-.than-bai:last-child {
+.body-text:last-of-type {
     margin-bottom: 0;
 }
 
 /* ===== Chữ cái đầu rơi (Drop Cap) ===== */
-p.than-bai::first-letter {
+p.body-text::first-letter {
     float: left;
     font-size: 3rem;
     font-weight: bold;
@@ -101,26 +103,41 @@ p.than-bai::first-letter {
     padding: 0.1rem 0.4rem 0 0;
 }
 
+/* ===== Footer bài viết ===== */
+.article-footer {
+    clear: both;                   /* nằm dưới ảnh float */
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-soft);
+}
+
+.article-footer p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+}
+
 /* ===== Màn hình nhỏ (điện thoại) ===== */
 @media (max-width: 600px) {
     body {
         padding: 16px 10px;
     }
 
-    .bai-viet {
+    .article-card {
         padding: 18px 16px;
     }
 
-    .bai-viet h1 {
+    .article-card h1 {
         font-size: 24px;
     }
 
-    .sapo,
-    .than-bai {
+    .lead,
+    .body-text {
         font-size: 16px;
     }
 
-    .anh-noi {
+    .float-img {
         float: none;
         display: block;
         width: 100%;
@@ -129,7 +146,7 @@ p.than-bai::first-letter {
     }
 
     /* Drop cap nhỏ lại để luôn thẳng hàng trên màn hình hẹp */
-    p.than-bai::first-letter {
+    p.body-text::first-letter {
         font-size: 2.4rem;
         line-height: 0.9;
         padding: 0.15rem 0.3rem 0 0;
@@ -146,5 +163,7 @@ p.than-bai::first-letter {
         --accent: #7ec8e3;           /* tiêu đề, drop cap: xanh biển sáng */
         --navy: #0f4c73;             /* nền sapo sáng hơn để nổi trên khung tối */
         --shadow: rgba(0, 0, 0, 0.7);
+        --muted: #9fb3c2;
+        --border-soft: #2a3a47;
     }
 }

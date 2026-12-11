@@ -1,0 +1,55 @@
+:root {
+    --nen-dong-ho: #000000;
+    --do: #c62828;
+    --nen-trang: #f2f2f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 12px;
+    background: var(--nen-trang);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.khung-bai {
+    width: 520px;
+    max-width: 100%;
+}
+
+.an-di {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.dong-ho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    padding: 48px 24px;
+    background: var(--nen-dong-ho);
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.dong-ho img {
+    height: 52px;
+    width: auto;
+    image-rendering: pixelated;
+}
+
+.hai-cham {
+    margin: 0 4px;
+}

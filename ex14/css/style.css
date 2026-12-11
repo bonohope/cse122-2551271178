@@ -37,3 +37,61 @@ body {
     font-style: italic;
 }
 
+
+.luoi-ky-quan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 40px 32px;
+    background: #fafafa;
+}
+
+.ky-quan {
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+    border: 1px solid var(--vien-the);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.ky-quan img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border-bottom: 4px solid var(--xanh-la);
+    border-radius: 6px 6px 0 0;
+}
+
+.noi-dung {
+    padding: 16px 20px 20px;
+}
+
+.noi-dung h2 {
+    margin: 0 0 8px;
+    color: var(--xanh-dam);
+    font-size: 22px;
+}
+
+.noi-dung p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+.chan-trang {
+    padding: 14px;
+    text-align: center;
+    color: #fff;
+    background: var(--xanh-la);
+    font-size: 14px;
+}
+
+.chan-trang p {
+    margin: 0;
+}
+

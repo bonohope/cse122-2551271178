@@ -61,7 +61,8 @@ main {
     letter-spacing: 2px;
     text-align: center;
     padding: 18px 24px;
-    margin: 0 0 28px;
+    /* Kéo dải hồng tràn sát viền trên/trái/phải của khung (bù padding 24px 20px của .poem) */
+    margin: -24px -20px 28px;
 }
 
 .stanza p {
@@ -103,10 +104,13 @@ main {
     }
 
     .poem h1 {
+        margin: -16px -12px 20px;   /* khớp padding khung trên màn hình nhỏ */
+    }
+
+    .poem h1 {
         font-size: 1.8rem;
         letter-spacing: 1px;
         padding: 12px 16px;
-        margin-bottom: 20px;
     }
 
     .stanza p {

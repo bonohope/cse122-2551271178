@@ -95,3 +95,39 @@ body {
     margin: 0;
 }
 
+
+@media (max-width: 900px) {
+    .luoi-ky-quan {
+        grid-template-columns: 1fr;
+    }
+
+    .ky-quan {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .ky-quan img {
+        flex: none;
+        width: 45%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        border-bottom: none;
+        border-right: 4px solid var(--xanh-la);
+        border-radius: 6px 0 0 6px;
+    }
+
+    .noi-dung {
+        align-self: center;
+    }
+
+    .ky-quan:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .ky-quan:nth-child(even) img {
+        border-right: none;
+        border-left: 4px solid var(--xanh-la);
+        border-radius: 0 6px 6px 0;
+    }
+}
+

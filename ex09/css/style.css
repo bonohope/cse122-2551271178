@@ -26,7 +26,7 @@ body {
     padding: 40px 16px;
 }
 
-.the-cv {
+.cv-card {
     max-width: 860px;
     margin: 0 auto;
     background: var(--card-bg);
@@ -37,7 +37,7 @@ body {
     box-shadow: 0 12px 30px var(--shadow);
 }
 
-.cot-trai {
+.sidebar {
     background: linear-gradient(180deg, var(--primary), var(--primary-dark));
     color: var(--text-light);
     padding: 32px 24px;
@@ -58,45 +58,45 @@ body {
     justify-content: center;
 }
 
-.cot-trai h1 {
+.sidebar h1 {
     margin: 0 0 6px;
     font-size: 22px;
 }
 
-.chuc-danh {
+.job-title {
     margin: 0 0 24px;
     font-size: 14px;
     opacity: 0.9;
 }
 
 /* Khối liên hệ: thẻ address mặc định in nghiêng nên đặt lại font-style */
-.lien-he {
+.contact {
     font-style: normal;
     text-align: left;
     font-size: 14px;
     line-height: 2.1;
 }
 
-.lien-he ul {
+.contact ul {
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.lien-he a {
+.contact a {
     color: var(--text-light);
     text-decoration: none;
 }
 
-.lien-he a:hover {
+.contact a:hover {
     text-decoration: underline;
 }
 
-.cot-phai {
+.content {
     padding: 28px 36px;
 }
 
-.cot-phai h2 {
+.content h2 {
     color: var(--primary-text);
     font-size: 18px;
     margin: 0 0 12px;
@@ -104,13 +104,13 @@ body {
     border-bottom: 2px solid var(--border);
 }
 
-.cot-phai p {
+.content p {
     margin: 0 0 18px;
     font-size: 15px;
     line-height: 1.8;
 }
 
-.ky-nang {
+.skills {
     list-style: none;
     margin: 0 0 18px;
     padding: 0;
@@ -119,7 +119,7 @@ body {
     gap: 10px;
 }
 
-.ky-nang li {
+.skills li {
     background: var(--chip-bg);
     color: var(--chip-text);
     font-size: 14px;
@@ -127,27 +127,47 @@ body {
     border-radius: 999px;
 }
 
-.cot-phai a {
+.content a {
     color: var(--primary-text);
 }
 
 /* Viền rõ ràng khi di chuyển bằng bàn phím (Tab) */
-.cot-phai a:focus-visible {
+.content a:focus-visible {
     outline: 2px solid var(--primary-text);
     outline-offset: 2px;
 }
 
-.lien-he a:focus-visible {
+.contact a:focus-visible {
     outline: 2px solid var(--text-light);
     outline-offset: 2px;
 }
 
+/* ===== Skip link: chỉ hiện khi được focus bằng bàn phím ===== */
+.skip-link {
+    position: absolute;
+    left: 16px;
+    top: -60px;
+    padding: 8px 14px;
+    background: var(--primary);
+    color: var(--text-light);
+    border-radius: 6px;
+    z-index: 10;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+.content:focus {
+    outline: none;               /* focus từ skip link không cần viền */
+}
+
 @media (max-width: 640px) {
-    .the-cv {
+    .cv-card {
         grid-template-columns: 1fr;
     }
 
-    .cot-phai {
+    .content {
         padding: 24px 20px;
     }
 }
@@ -163,5 +183,36 @@ body {
         --chip-bg: #1F3554;          /* chip kỹ năng xanh trầm */
         --chip-text: #CFE2FA;
         --shadow: rgba(0, 0, 0, 0.6);
+    }
+}
+
+/* ===== Bản in / xuất PDF ===== */
+@media print {
+    body {
+        background: #FFFFFF;
+        padding: 0;
+    }
+
+    .skip-link {
+        display: none;
+    }
+
+    .cv-card {
+        box-shadow: none;
+        border: 1px solid #cccccc;
+        max-width: none;
+    }
+
+    /* Giữ màu nền sidebar và chip khi in */
+    .sidebar,
+    .skills li {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .content a::after {
+        content: " (" attr(href) ")";
+        font-size: 12px;
+        color: #555555;
     }
 }

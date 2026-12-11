@@ -7,27 +7,32 @@
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Hồ sơ cá nhân Nguyễn Văn An">
     <meta property="og:description" content="Sinh viên CNTT K67, Đại học Thủy lợi – định hướng Front-end Developer.">
+    <meta property="og:url" content="https://bonohope.github.io/cse122-2551271178/ex09/">
+    <meta property="og:image" content="https://bonohope.github.io/cse122-2551271178/ex09/screenshots/demo.png">
     <title>Bài 09 - Hồ sơ cá nhân Nguyễn Văn An</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <article class="the-cv">
-        <aside class="cot-trai">
-            <div class="avatar">NA</div>
-            <h1>Nguyễn Văn An</h1>
-            <p class="chuc-danh">Sinh viên CNTT · K67</p>
+    <a class="skip-link" href="#main-content">Bỏ qua đến nội dung chính</a>
 
-            <address class="lien-he">
+    <article class="cv-card">
+        <aside class="sidebar">
+            <div class="avatar" role="img" aria-label="Ảnh đại diện Nguyễn Văn An">NA</div>
+            <h1>Nguyễn Văn An</h1>
+            <p class="job-title">Sinh viên CNTT · K67</p>
+
+            <address class="contact">
                 <ul>
-                    <li>✉ <a href="mailto:an.nv@tlu.edu.vn">an.nv@tlu.edu.vn</a></li>
-                    <li>☎ <a href="tel:+84987654321">0987 654 321</a></li>
-                    <li>⌂ Hà Nội</li>
-                    <li>⚑ <a href="https://github.com/annv" target="_blank" rel="noopener noreferrer">github.com/annv</a></li>
+                    <li><span aria-hidden="true">✉</span> <a href="mailto:an.nv@tlu.edu.vn">an.nv@tlu.edu.vn</a></li>
+                    <li><span aria-hidden="true">☎</span> <a href="tel:+84987654321">0987 654 321</a></li>
+                    <li><span aria-hidden="true">⌂</span> Hà Nội</li>
+                    <li><span aria-hidden="true">⚑</span> <a href="https://github.com/annv" target="_blank" rel="noopener noreferrer">github.com/annv</a></li>
                 </ul>
             </address>
         </aside>
 
-        <main class="cot-phai">
+        <main id="main-content" class="content" tabindex="-1">
             <section aria-labelledby="gioi-thieu">
                 <h2 id="gioi-thieu">Giới thiệu</h2>
                 <p>Sinh viên năm 3 ngành Công nghệ thông tin, yêu thích lập trình web và thiết kế giao diện. Đang tìm cơ hội thực tập vị trí Front-end Developer.</p>
@@ -35,7 +40,7 @@
 
             <section aria-labelledby="ky-nang">
                 <h2 id="ky-nang">Kỹ năng</h2>
-                <ul class="ky-nang">
+                <ul class="skills">
                     <li>HTML5</li>
                     <li>CSS3</li>
                     <li>JavaScript</li>

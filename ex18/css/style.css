@@ -101,3 +101,22 @@ body {
     padding: 4px 0;
     font-size: 18px;
 }
+
+@media (max-width: 600px) {
+    .bai-viet h1 {
+        font-size: 34px;
+    }
+
+    .anh-hoa {
+        float: none;
+        margin: 0 auto 16px;
+    }
+
+    .huong-vi {
+        padding: 16px;
+    }
+
+    .huong-vi ul {
+        columns: 1;
+    }
+}

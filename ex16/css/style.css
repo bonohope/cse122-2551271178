@@ -178,3 +178,12 @@ body {
     color: var(--chu-phu);
     font-size: 14px;
 }
+
+@media (max-width: 420px) {
+    .form-them,
+    .danh-sach,
+    .dem-viec {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}

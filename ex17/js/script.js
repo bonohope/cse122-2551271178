@@ -45,3 +45,38 @@ function kiemTraXacNhan() {
     }
     return "";
 }
+
+function hienKetQua(o, loi) {
+    const thongBao = document.getElementById(o.getAttribute("aria-describedby"));
+    o.classList.toggle("loi", loi !== "");
+    o.classList.toggle("hop-le", loi === "");
+    thongBao.classList.toggle("loi", loi !== "");
+    thongBao.classList.toggle("hop-le", loi === "");
+    o.setAttribute("aria-invalid", loi !== "" ? "true" : "false");
+    thongBao.textContent = loi !== "" ? "✗ " + loi : "✓ Hợp lệ";
+    return loi === "";
+}
+
+const cacO = [
+    { o: oHoTen, kiemTra: kiemTraHoTen },
+    { o: oEmail, kiemTra: kiemTraEmail },
+    { o: oMatKhau, kiemTra: kiemTraMatKhau },
+    { o: oXacNhan, kiemTra: kiemTraXacNhan }
+];
+
+cacO.forEach(function (muc) {
+    muc.o.addEventListener("blur", function () {
+        if (muc.o.value !== "") {
+            hienKetQua(muc.o, muc.kiemTra());
+        }
+    });
+    muc.o.addEventListener("input", function () {
+        thanhCong.hidden = true;
+        if (muc.o.classList.contains("loi") || muc.o.classList.contains("hop-le")) {
+            hienKetQua(muc.o, muc.kiemTra());
+        }
+        if (muc.o === oMatKhau && oXacNhan.value !== "") {
+            hienKetQua(oXacNhan, kiemTraXacNhan());
+        }
+    });
+});

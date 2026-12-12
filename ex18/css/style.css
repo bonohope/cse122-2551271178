@@ -33,3 +33,25 @@ body {
     color: var(--cam);
     font-size: 22px;
 }
+
+.anh-hoa {
+    float: right;
+    width: 220px;
+    margin: 4px 0 16px 28px;
+    text-align: center;
+}
+
+.anh-hoa img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.anh-hoa figcaption {
+    margin-top: 6px;
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+}

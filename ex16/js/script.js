@@ -66,4 +66,38 @@ function capNhatSoDem() {
     }
 }
 
+function themViec(ten) {
+    cacViec.push({ id: idTiepTheo++, ten: ten, xong: false });
+    veDanhSach();
+}
+
+function doiTrangThai(id) {
+    const viec = cacViec.find(function (v) {
+        return v.id === id;
+    });
+    viec.xong = !viec.xong;
+    veDanhSach();
+    document.getElementById("viec-" + id).focus();
+}
+
+function xoaViec(id) {
+    cacViec = cacViec.filter(function (v) {
+        return v.id !== id;
+    });
+    veDanhSach();
+    oViec.focus();
+}
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const ten = oViec.value.trim();
+    if (ten === "") {
+        oViec.focus();
+        return;
+    }
+    themViec(ten);
+    oViec.value = "";
+    oViec.focus();
+});
+
 veDanhSach();

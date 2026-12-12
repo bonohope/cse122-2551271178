@@ -114,3 +114,9 @@ body {
     color: #166534;
     text-align: center;
 }
+
+@media (max-width: 480px) {
+    .the-form {
+        padding: 22px 16px;
+    }
+}

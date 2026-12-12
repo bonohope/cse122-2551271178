@@ -71,3 +71,33 @@ body {
     font-weight: bold;
     line-height: 0.85;
 }
+
+.huong-vi {
+    clear: both;
+    margin-top: 28px;
+    padding: 18px 28px;
+    background: var(--nen-khoi);
+    border: 2px solid var(--xanh);
+    border-radius: 8px;
+}
+
+.huong-vi h2 {
+    margin: 0 0 10px;
+    color: var(--xanh);
+    font-size: 22px;
+    font-style: italic;
+}
+
+.huong-vi ul {
+    columns: 2;
+    column-gap: 40px;
+    margin: 0;
+    padding-left: 24px;
+    list-style-image: url("../images/icon_list_c.gif");
+}
+
+.huong-vi li {
+    break-inside: avoid;
+    padding: 4px 0;
+    font-size: 18px;
+}

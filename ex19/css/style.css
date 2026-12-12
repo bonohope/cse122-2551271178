@@ -65,3 +65,20 @@ body {
     color: var(--do);
     font-weight: bold;
 }
+
+@media (max-width: 700px) {
+    .anh-doi-cat {
+        float: none;
+        width: 100%;
+        max-width: none;
+        margin: 0 0 20px;
+    }
+
+    .noi-dung h1 {
+        font-size: 30px;
+    }
+
+    .khung-chu {
+        padding: 8px 16px;
+    }
+}

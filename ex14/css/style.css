@@ -157,3 +157,16 @@ body {
         border-radius: 6px 6px 0 0;
     }
 }
+
+.nut-len-dau {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 16px;
+    border: 2px solid var(--vang);
+    border-radius: 6px;
+    background: var(--xanh-dam);
+    color: #FFFFFF;
+    font-size: 15px;
+    cursor: pointer;
+}

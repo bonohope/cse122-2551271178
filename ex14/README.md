@@ -18,6 +18,7 @@ Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha. Bài 14 môn CSE12
 
 - HTML5: `header`, `main`, `article`, `footer`
 - CSS3: Grid, Flexbox, `:nth-child(even)`, `aspect-ratio`, `object-fit`, media query
+- JavaScript: nút “↑ Đầu trang” hiện khi cuộn xuống, sự kiện `scroll` và `click`, `scrollTo`
 
 ## Cấu trúc thư mục
 
@@ -32,6 +33,7 @@ ex14/
 ├── images/5-mekong.jpg
 ├── images/6-phong-nha.jpg
 ├── index.html
+├── js/script.js
 └── screenshots/demo.png
 ```
 

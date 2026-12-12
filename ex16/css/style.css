@@ -1,0 +1,57 @@
+:root {
+    --tim: #6d28d9;
+    --tim-nhat: #ede9fe;
+    --vien-o: #a78bfa;
+    --nen-xoa: #fde2e2;
+    --chu-xoa: #b91c1c;
+    --chu-phu: #6b7280;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 12px;
+    background: #f3f4f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+}
+
+.an-di {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.ung-dung {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.12);
+    overflow: hidden;
+}
+
+.dau-the {
+    padding: 22px 26px;
+    background: var(--tim);
+    color: #FFFFFF;
+}
+
+.dau-the h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+}
+
+.dau-the p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}

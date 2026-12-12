@@ -190,3 +190,27 @@ document.getElementById("ban-phim").addEventListener("click", function (event) {
         bamBang();
     }
 });
+
+const PHIM = { "+": "+", "-": "−", "*": "×", "x": "×", "/": "÷", "%": "%", ".": ".", ",": "." };
+
+document.addEventListener("keydown", function (event) {
+    if ((event.key === "Enter" || event.key === " ") && event.target.closest("button")) {
+        return;
+    }
+    if (/^[0-9]$/.test(event.key)) {
+        nhap(event.key);
+    } else if (PHIM[event.key]) {
+        event.preventDefault();
+        nhap(PHIM[event.key]);
+    } else if (event.key === "(" || event.key === ")") {
+        bamNgoac();
+    } else if (event.key === "Enter" || event.key === "=") {
+        event.preventDefault();
+        bamBang();
+    } else if (event.key === "Escape") {
+        xoaHet();
+    } else if (event.key === "Backspace" && !vuaTinhXong) {
+        bieuThuc = bieuThuc.slice(0, -1);
+        capNhatManHinh();
+    }
+});

@@ -69,3 +69,52 @@ body {
     font-size: 40px;
     font-weight: bold;
 }
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background: var(--nut-so);
+    color: var(--chu-nut);
+    font-size: 22px;
+    cursor: pointer;
+    transition: filter 0.15s, transform 0.05s;
+}
+
+.nut:hover {
+    filter: brightness(1.2);
+}
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 3px solid var(--chu-man-hinh);
+    outline-offset: 2px;
+}
+
+.nut-phep {
+    background: var(--nut-phep);
+    color: #FFFFFF;
+}
+
+.nut-xoa {
+    background: var(--nut-xoa);
+    color: #FFFFFF;
+}
+
+.nut-bang {
+    background: var(--nut-bang);
+    color: #FFFFFF;
+}
+
+.nut-rong {
+    grid-column: span 2;
+}

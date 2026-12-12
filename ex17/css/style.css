@@ -88,3 +88,29 @@ body {
 .thong-bao.hop-le {
     color: var(--hop-le);
 }
+
+.the-form button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: var(--cam);
+    color: #FFFFFF;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.the-form button:hover,
+.the-form button:focus-visible {
+    background: #9a3412;
+}
+
+.thanh-cong {
+    margin: 16px 0 0;
+    padding: 12px;
+    border-radius: 8px;
+    background: #dcfce7;
+    color: #166534;
+    text-align: center;
+}

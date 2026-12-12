@@ -80,3 +80,24 @@ cacO.forEach(function (muc) {
         }
     });
 });
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    let oSaiDauTien = null;
+    cacO.forEach(function (muc) {
+        const hopLe = hienKetQua(muc.o, muc.kiemTra());
+        if (!hopLe && oSaiDauTien === null) {
+            oSaiDauTien = muc.o;
+        }
+    });
+
+    if (oSaiDauTien) {
+        thanhCong.hidden = true;
+        oSaiDauTien.focus();
+        return;
+    }
+
+    thanhCong.textContent = "Đăng ký thành công! Chào mừng " + oHoTen.value.trim() + ".";
+    thanhCong.hidden = false;
+});

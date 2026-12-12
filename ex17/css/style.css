@@ -65,3 +65,26 @@ body {
     outline: 3px solid var(--vien-form);
     outline-offset: 1px;
 }
+
+.nhom input.loi {
+    border-color: var(--loi);
+    background: #fef2f2;
+}
+
+.nhom input.hop-le {
+    border-color: var(--hop-le);
+}
+
+.thong-bao {
+    min-height: 1.3em;
+    margin: 6px 0 0;
+    font-size: 14px;
+}
+
+.thong-bao.loi {
+    color: var(--loi);
+}
+
+.thong-bao.hop-le {
+    color: var(--hop-le);
+}

@@ -91,3 +91,102 @@ function hienDep(chuoi) {
 function capNhatManHinh() {
     phepTinhEl.textContent = hienDep(bieuThuc);
 }
+
+function nhap(kyTuMoi) {
+    const laPhep = PHEP_TOAN.includes(kyTuMoi);
+
+    if (vuaTinhXong) {
+        const ketQuaTruoc = ketQuaEl.textContent;
+        const dungLai = (laPhep || kyTuMoi === "%") && /^−?[0-9.]+$/.test(ketQuaTruoc);
+        bieuThuc = dungLai ? ketQuaTruoc : "";
+        vuaTinhXong = false;
+    }
+    const cuoi = bieuThuc.slice(-1);
+
+    if (laPhep) {
+        if (bieuThuc === "" || cuoi === "(") {
+            if (kyTuMoi === "−") {
+                bieuThuc += kyTuMoi;
+            }
+        } else if (PHEP_TOAN.includes(cuoi)) {
+            bieuThuc = bieuThuc.slice(0, -1) + kyTuMoi;
+        } else {
+            bieuThuc += kyTuMoi;
+        }
+    } else if (kyTuMoi === ".") {
+        const soCuoi = bieuThuc.split(/[+−×÷()%]/).pop();
+        if (!soCuoi.includes(".")) {
+            bieuThuc += soCuoi === "" ? "0." : ".";
+        }
+    } else if (kyTuMoi === "%") {
+        if (/[0-9)]/.test(cuoi)) {
+            bieuThuc += "%";
+        }
+    } else {
+        if (cuoi === ")" || cuoi === "%") {
+            bieuThuc += "×";
+        }
+        bieuThuc += kyTuMoi;
+    }
+    capNhatManHinh();
+}
+
+function bamNgoac() {
+    if (vuaTinhXong) {
+        bieuThuc = "";
+        vuaTinhXong = false;
+    }
+    const cuoi = bieuThuc.slice(-1);
+    const soMo = (bieuThuc.match(/\(/g) || []).length;
+    const soDong = (bieuThuc.match(/\)/g) || []).length;
+
+    if (soMo > soDong && /[0-9)%]/.test(cuoi)) {
+        bieuThuc += ")";
+    } else {
+        if (/[0-9)%.]/.test(cuoi)) {
+            bieuThuc += "×";
+        }
+        bieuThuc += "(";
+    }
+    capNhatManHinh();
+}
+
+function bamBang() {
+    if (bieuThuc === "") {
+        return;
+    }
+    const soMo = (bieuThuc.match(/\(/g) || []).length;
+    const soDong = (bieuThuc.match(/\)/g) || []).length;
+    bieuThuc += ")".repeat(Math.max(0, soMo - soDong));
+
+    capNhatManHinh();
+    try {
+        ketQuaEl.textContent = dinhDang(tinhBieuThuc(bieuThuc));
+    } catch (loi) {
+        ketQuaEl.textContent = loi.message === "Không chia được cho 0" ? "Lỗi ÷ 0" : "Lỗi";
+    }
+    vuaTinhXong = true;
+}
+
+function xoaHet() {
+    bieuThuc = "";
+    vuaTinhXong = false;
+    ketQuaEl.textContent = "0";
+    capNhatManHinh();
+}
+
+document.getElementById("ban-phim").addEventListener("click", function (event) {
+    const nut = event.target.closest("button");
+    if (!nut) {
+        return;
+    }
+    if (nut.dataset.nhap) {
+        nhap(nut.dataset.nhap);
+    } else if (nut.dataset.lenh === "xoa") {
+        xoaHet();
+    } else if (nut.dataset.lenh === "ngoac") {
+        bamNgoac();
+    } else if (nut.dataset.lenh === "bang") {
+        bamBang();
+    }
+});

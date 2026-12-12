@@ -157,3 +157,14 @@ body {
 .hu-alpha {
     filter: opacity(0.4);
 }
+
+@media (max-width: 480px) {
+    .dong-chu {
+        font-size: 26px;
+    }
+
+    .thanh-nut button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}

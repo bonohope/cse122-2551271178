@@ -1,0 +1,35 @@
+:root {
+    --cam: #E65100;
+    --xanh: #2E7D32;
+    --nen-khoi: #f4fbf4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fffdf7;
+    color: #222;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.trang {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 24px 40px;
+}
+
+.bai-viet h1 {
+    margin: 0;
+    color: var(--cam);
+    font-size: 44px;
+    line-height: 1.1;
+}
+
+.phu-de {
+    margin: 4px 0 16px;
+    color: var(--cam);
+    font-size: 22px;
+}

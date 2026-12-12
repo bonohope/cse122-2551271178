@@ -61,3 +61,46 @@ body {
     background-clip: text;
     color: transparent;
 }
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.thanh-nut button {
+    padding: 9px 16px;
+    border: 1px solid #3a454d;
+    border-radius: 6px;
+    background: var(--nen-nut);
+    color: var(--chu);
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.thanh-nut button:hover {
+    background: #2e393f;
+}
+
+.thanh-nut button:focus-visible {
+    outline: 2px solid #ffd700;
+    outline-offset: 2px;
+}
+
+.thanh-nut button[aria-pressed="true"] {
+    background: var(--nut-chon);
+    border-color: var(--nut-chon);
+    color: #FFFFFF;
+}
+
+.ghi-chu {
+    margin-top: 22px;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.ghi-chu code {
+    color: #ffd700;
+}

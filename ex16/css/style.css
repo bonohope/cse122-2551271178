@@ -55,3 +55,38 @@ body {
     font-size: 14px;
     opacity: 0.9;
 }
+
+.form-them {
+    display: flex;
+    gap: 10px;
+    padding: 20px 26px;
+    border-bottom: 1px solid var(--tim-nhat);
+}
+
+.form-them input {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 14px;
+    border: 1px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.form-them input:focus-visible {
+    outline: 2px solid var(--vien-o);
+    border-color: var(--tim);
+}
+
+.form-them button {
+    padding: 0 20px;
+    border: none;
+    border-radius: 8px;
+    background: var(--tim);
+    color: #FFFFFF;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-them button:hover {
+    background: #5b21b6;
+}

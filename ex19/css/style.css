@@ -47,3 +47,21 @@ body {
     font-size: 40px;
     text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.25);
 }
+
+.khung-chu {
+    padding: 14px 28px;
+    border: 2px dashed var(--cam);
+    border-radius: 10px;
+}
+
+.khung-chu p {
+    margin: 12px 0;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.nhan-manh {
+    color: var(--do);
+    font-weight: bold;
+}

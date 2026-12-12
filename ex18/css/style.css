@@ -55,3 +55,19 @@ body {
     font-size: 14px;
     font-style: italic;
 }
+
+.bai-viet p:not(.phu-de) {
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.mo-dau::first-letter {
+    float: left;
+    margin: 6px 10px 0 0;
+    color: var(--cam);
+    font-size: 64px;
+    font-weight: bold;
+    line-height: 0.85;
+}

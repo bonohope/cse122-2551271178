@@ -15,6 +15,7 @@ môn CSE122 (Chương 2 – JavaScript).
 - Lời chào chữ `#c62828` trên nền `#FFFFFF` theo giờ hệ thống: trước 12h “Chào buổi sáng!”,
   12h–17h “Chào buổi chiều!”, từ 18h “Chào buổi tối!”.
 - `role="timer"` và `aria-label` đọc giờ hiện tại cho trình đọc màn hình.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 

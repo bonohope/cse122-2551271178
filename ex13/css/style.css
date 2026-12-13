@@ -81,3 +81,14 @@ body {
         font-size: 28px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --do: #ff8a80;
+        --nen-trang: #1f2937;
+    }
+
+    .chao {
+        background: #111827;
+    }
+}

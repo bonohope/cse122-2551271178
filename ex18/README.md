@@ -14,6 +14,7 @@ Trang bài viết “Bông điên điển – món ngon mùa nước nổi” k�
 - Khối `aside` “Hương vị miền Nam”: viền `2px solid #2E7D32`, nền `#f4fbf4`, tiêu đề in nghiêng màu
   `#2E7D32`, danh sách 7 món **chia 2 cột** bằng `columns: 2`.
 - Điện thoại: ảnh xuống dưới phần chữ, danh sách về 1 cột.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 

@@ -126,3 +126,14 @@ body {
         columns: 1;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --cam: #ffab70;
+        --xanh: #81c784;
+        --nen-trang: #1b1a17;
+        --nen-khoi: #1e2a20;
+        --chu: #eceae4;
+        --chu-phu: #b8b4aa;
+    }
+}

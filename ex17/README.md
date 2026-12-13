@@ -20,6 +20,7 @@ Quy tắc kiểm tra:
 - Bấm **Đăng ký** khi còn lỗi thì chặn gửi (`preventDefault`) và đưa con trỏ tới ô sai đầu tiên.
 - Kiểm tra lại ngay khi rời ô (`blur`) và khi đang gõ sửa lỗi (`input`).
 - Thẻ form rộng 560px, nền `#FFFFFF`, viền `#fed7aa`, bo góc 12px; tiêu đề `#c2410c`; nút nền `#c2410c`.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 

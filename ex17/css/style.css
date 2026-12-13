@@ -120,3 +120,47 @@ body {
         padding: 22px 16px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --vien-form: #7c2d12;
+        --loi: #f87171;
+        --hop-le: #4ade80;
+    }
+
+    body {
+        background: #1c1410;
+        color: #f3f4f6;
+    }
+
+    .the-form {
+        background: #292018;
+    }
+
+    .the-form h1 {
+        color: #fdba74;
+    }
+
+    .mo-ta {
+        color: #d1d5db;
+    }
+
+    .nhom label {
+        color: #f3f4f6;
+    }
+
+    .nhom input {
+        background: #1c1410;
+        border-color: #6b7280;
+        color: #f3f4f6;
+    }
+
+    .nhom input.loi {
+        border-color: var(--loi);
+        background: #3b1212;
+    }
+
+    .nhom input.hop-le {
+        border-color: var(--hop-le);
+    }
+}

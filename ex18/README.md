@@ -7,17 +7,18 @@
 Trang bài viết “Bông điên điển – món ngon mùa nước nổi” kèm khối “Hương vị miền Nam” liệt kê
 7 món đặc sản. Bài 18 môn CSE122 (Chương 3 – CSS3).
 
-- Tiêu đề màu cam `#E65100`, cỡ lớn, kèm phụ đề.
-- Chữ cái đầu đoạn mở đầu là **drop cap** màu `#E65100` (`p::first-letter`).
-- Ảnh hoa nổi bên phải (`float: right`), bo góc, có chú thích.
-- Khối `aside` “Hương vị miền Nam”: viền `#2E7D32`, nền `#f4fbf4`, tiêu đề in nghiêng màu
-  `#2E7D32`, danh sách **chia 2 cột** bằng `columns: 2`, dấu đầu dòng là ảnh `icon_list_c.gif`.
-- Điện thoại: ảnh nằm giữa, danh sách về 1 cột.
+- Tiêu đề 2 dòng màu cam `#E65100`: dòng trên 30px in đậm, dòng dưới `0.6em` nét thường.
+- Phần bài viết chia **2 cột `2fr 1fr`** bằng CSS Grid: cột trái là 2 đoạn văn, cột phải là ảnh
+  bo góc 8px có chú thích.
+- Chữ cái đầu đoạn 1 là **drop cap** màu `#E65100`, cỡ `3rem` (`p:first-of-type::first-letter`).
+- Khối `aside` “Hương vị miền Nam”: viền `2px solid #2E7D32`, nền `#f4fbf4`, tiêu đề in nghiêng màu
+  `#2E7D32`, danh sách 7 món **chia 2 cột** bằng `columns: 2`.
+- Điện thoại: ảnh xuống dưới phần chữ, danh sách về 1 cột.
 
 ## Công nghệ
 
-- HTML5: `article`, `header`, `figure/figcaption`, `aside`, `ul`
-- CSS3: `::first-letter`, `float`, `columns`, `list-style-image`, `break-inside`, media query
+- HTML5: `article`, `figure/figcaption`, `aside`, `ul`
+- CSS3: `::first-letter`, Grid, `columns`, `break-inside`, media query
 
 ## Cấu trúc thư mục
 
@@ -26,7 +27,6 @@ ex18/
 ├── README.md
 ├── css/style.css
 ├── images/Diendien.jpg
-├── images/icon_list_c.gif
 ├── index.html
 └── screenshots/demo.png
 ```

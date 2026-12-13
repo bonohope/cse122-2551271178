@@ -1,7 +1,10 @@
 :root {
     --cam: #E65100;
     --xanh: #2E7D32;
+    --nen-trang: #fffdf7;
     --nen-khoi: #f4fbf4;
+    --chu: #222;
+    --chu-phu: #666;
 }
 
 * {
@@ -10,8 +13,8 @@
 
 body {
     margin: 0;
-    background: #fffdf7;
-    color: #222;
+    background: var(--nen-trang);
+    color: var(--chu);
     font-family: "Times New Roman", Times, serif;
 }
 
@@ -22,22 +25,43 @@ body {
 }
 
 .bai-viet h1 {
-    margin: 0;
+    margin: 0 0 14px;
     color: var(--cam);
-    font-size: 44px;
-    line-height: 1.1;
+    font-size: 30px;
+    line-height: 1.2;
 }
 
-.phu-de {
-    margin: 4px 0 16px;
+.bai-viet h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.doan-van p {
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.doan-van p:first-of-type::first-letter {
+    float: left;
+    margin: 8px 8px 0 0;
     color: var(--cam);
-    font-size: 22px;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
 }
 
 .anh-hoa {
-    float: right;
-    width: 220px;
-    margin: 4px 0 16px 28px;
+    margin: 6px 0 0;
     text-align: center;
 }
 
@@ -45,36 +69,18 @@ body {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 10px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
 }
 
 .anh-hoa figcaption {
     margin-top: 6px;
-    color: #666;
+    color: var(--chu-phu);
     font-size: 14px;
     font-style: italic;
 }
 
-.bai-viet p:not(.phu-de) {
-    margin: 0 0 14px;
-    font-size: 18px;
-    line-height: 1.8;
-    text-align: justify;
-}
-
-.mo-dau::first-letter {
-    float: left;
-    margin: 6px 10px 0 0;
-    color: var(--cam);
-    font-size: 64px;
-    font-weight: bold;
-    line-height: 0.85;
-}
-
 .huong-vi {
-    clear: both;
-    margin-top: 28px;
+    margin-top: 20px;
     padding: 18px 28px;
     background: var(--nen-khoi);
     border: 2px solid var(--xanh);
@@ -93,7 +99,7 @@ body {
     column-gap: 40px;
     margin: 0;
     padding-left: 24px;
-    list-style-image: url("../images/icon_list_c.gif");
+    list-style: disc;
 }
 
 .huong-vi li {
@@ -103,13 +109,13 @@ body {
 }
 
 @media (max-width: 600px) {
-    .bai-viet h1 {
-        font-size: 34px;
+    .cot-bai {
+        grid-template-columns: 1fr;
     }
 
     .anh-hoa {
-        float: none;
-        margin: 0 auto 16px;
+        max-width: 280px;
+        margin: 0 auto;
     }
 
     .huong-vi {

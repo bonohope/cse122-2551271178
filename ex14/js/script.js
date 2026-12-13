@@ -3,12 +3,17 @@ nutLenDau.type = "button";
 nutLenDau.className = "nut-len-dau";
 nutLenDau.textContent = "↑ Đầu trang";
 nutLenDau.hidden = true;
-document.body.appendChild(nutLenDau);
+document.body.append(nutLenDau);
 
-window.addEventListener("scroll", function () {
+const giamChuyenDong = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+const anHienNut = () => {
     nutLenDau.hidden = window.scrollY < 80;
-});
+};
 
-nutLenDau.addEventListener("click", function () {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-});
+const veDauTrang = () => {
+    window.scrollTo({ top: 0, behavior: giamChuyenDong.matches ? "auto" : "smooth" });
+};
+
+window.addEventListener("scroll", anHienNut);
+nutLenDau.addEventListener("click", veDauTrang);

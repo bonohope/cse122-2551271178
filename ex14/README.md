@@ -9,7 +9,7 @@ Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha. Bài 14 môn CSE12
 
 - Dải tiêu đề nền `#2E7D32`, chữ vàng `#FFEB3B`, căn giữa.
 - Đoạn dẫn nhập chữ `#1b5e20`, in nghiêng.
-- Mỗi kỳ quan là một `article`: ảnh viền xanh `#2E7D32` bo góc 6px, tiêu đề đánh số 1–6
+- Mỗi kỳ quan là một `article`: ảnh cao 150px, viền đáy `3px solid #2E7D32`, thẻ bo góc 8px, tiêu đề đánh số 1–6
   màu `#1b5e20`, đoạn mô tả.
 - Bố cục **CSS Grid 3 cột** trên máy tính. Màn hình vừa (≤ 900px): mỗi khối nằm ngang và
   `:nth-child(even)` đảo ảnh sang phải tạo bố cục **ảnh – chữ so le**. Điện thoại: 1 cột.

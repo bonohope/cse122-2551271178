@@ -13,6 +13,7 @@ Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha. Bài 14 môn CSE12
   màu `#1b5e20`, đoạn mô tả.
 - Bố cục **CSS Grid 3 cột** trên máy tính. Màn hình vừa (≤ 900px): mỗi khối nằm ngang và
   `:nth-child(even)` đảo ảnh sang phải tạo bố cục **ảnh – chữ so le**. Điện thoại: 1 cột.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 

@@ -175,3 +175,27 @@ body {
     outline: 3px solid var(--vang);
     outline-offset: 2px;
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --xanh-dam: #a5d6a7;
+        --vien-the: #37474f;
+    }
+
+    body {
+        background: #121a14;
+        color: #e0e0e0;
+    }
+
+    .luoi-ky-quan {
+        background: #121a14;
+    }
+
+    .ky-quan {
+        background: #1c2a1f;
+    }
+
+    .nut-len-dau {
+        background: #1b5e20;
+    }
+}

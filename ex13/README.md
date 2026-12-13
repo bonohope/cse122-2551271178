@@ -12,8 +12,8 @@ môn CSE122 (Chương 2 – JavaScript).
 - Hàm `hienSo(so, idChuc, idDonVi)` đổi một số thành **2 ảnh** (hàng chục + hàng đơn vị)
   bằng `Math.floor(so / 10)` và `so % 10`.
 - `setInterval(capNhatDongHo, 1000)` cập nhật mỗi giây.
-- Lời chào chữ `#c62828` trên nền `#FFFFFF` theo giờ hệ thống: trước 12h “Chào buổi sáng”,
-  12h–17h “Chào buổi chiều”, từ 18h “Chào buổi tối”.
+- Lời chào chữ `#c62828` trên nền `#FFFFFF` theo giờ hệ thống: trước 12h “Chào buổi sáng!”,
+  12h–17h “Chào buổi chiều!”, từ 18h “Chào buổi tối!”.
 - `role="timer"` và `aria-label` đọc giờ hiện tại cho trình đọc màn hình.
 
 ## Công nghệ

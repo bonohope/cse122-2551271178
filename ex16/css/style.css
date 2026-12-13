@@ -34,13 +34,13 @@ body {
     max-width: 100%;
     margin: 0 auto;
     background: #FFFFFF;
-    border-radius: 14px;
-    box-shadow: 0 10px 30px rgba(17, 24, 39, 0.12);
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
     overflow: hidden;
 }
 
 .dau-the {
-    padding: 22px 26px;
+    padding: 18px 24px;
     background: var(--tim);
     color: #FFFFFF;
 }
@@ -59,7 +59,7 @@ body {
 .form-them {
     display: flex;
     gap: 10px;
-    padding: 20px 26px;
+    padding: 20px 24px;
     border-bottom: 1px solid var(--tim-nhat);
 }
 
@@ -94,7 +94,7 @@ body {
 .danh-sach {
     list-style: none;
     margin: 0;
-    padding: 6px 26px;
+    padding: 6px 24px;
 }
 
 .viec {
@@ -151,7 +151,7 @@ body {
 
 .nut-xoa {
     flex: none;
-    padding: 6px 12px;
+    padding: 5px 12px;
     border: none;
     border-radius: 6px;
     background: var(--nen-xoa);
@@ -174,7 +174,7 @@ body {
 
 .dem-viec {
     margin: 0;
-    padding: 18px 26px 22px;
+    padding: 18px 24px 22px;
     color: var(--chu-phu);
     font-size: 14px;
 }

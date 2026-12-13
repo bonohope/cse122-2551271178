@@ -19,11 +19,8 @@ const MO_TA = {
 };
 
 function apHieuUng(ten) {
-    anh.classList.forEach(function (lop) {
-        if (lop.startsWith("hu-")) {
-            anh.classList.remove(lop);
-        }
-    });
+    const lopCu = [...anh.classList].filter((lop) => lop.startsWith("hu-"));
+    anh.classList.remove(...lopCu);
     anh.classList.add("hu-" + ten);
 
     thanhNut.querySelectorAll("button").forEach(function (nut) {
@@ -39,3 +36,7 @@ thanhNut.addEventListener("click", function (event) {
         apHieuUng(nut.dataset.hieuUng);
     }
 });
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelector("svg").pauseAnimations();
+}

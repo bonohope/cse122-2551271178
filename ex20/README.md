@@ -16,7 +16,7 @@
 | Glow / Shadow / Bold Shadow / DropShadow | các biến thể `drop-shadow(...)` |
 | Blur | `filter: blur(3px)` |
 | Wave | bộ lọc SVG `feTurbulence` + `feDisplacementMap` (gợn sóng chuyển động) |
-| Mask | `mask-image: radial-gradient(...)` |
+| Mask | `mask-image: radial-gradient(...)`, thu dần bằng `@keyframes` |
 | Alpha | `filter: opacity(0.4)` |
 
 - Nền trang tối, khung ảnh nền `#1c2226` bo góc 12px; dòng chữ gradient vàng gold, in nghiêng.
@@ -29,6 +29,12 @@
 - HTML5: `button`, `aria-pressed`, SVG `filter`
 - CSS3: `filter`, `transform`, `mask-image`, `background-clip: text`, `transition`
 - JavaScript: event delegation, `classList`, `dataset`
+
+## Ghi chú tương thích
+
+- Nút Wave cần trình duyệt hỗ trợ bộ lọc SVG, nút Mask cần `mask-image`: dùng bản mới của
+  Chrome, Edge hoặc Firefox.
+- Nếu máy bật chế độ giảm chuyển động, sóng của nút Wave đứng yên.
 
 ## Cấu trúc thư mục
 

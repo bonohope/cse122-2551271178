@@ -57,6 +57,8 @@ ex12/
 
 **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex12/
 
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
+
 ## Công nghệ
 
 - HTML5: `main`, `form`, `label`, `input type="number"`, `aria-live`

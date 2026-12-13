@@ -161,3 +161,23 @@ body {
         align-self: center;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --do: #ff8a80;
+        --xanh: #90caf9;
+        --vien-to-lich: #475569;
+        --nen-khung: rgba(30, 41, 59, 0.96);
+    }
+
+    body {
+        color: #e2e8f0;
+        background: #0f172a;
+    }
+
+    .to-lich,
+    .o-nhap input {
+        background: #0f172a;
+        color: #e2e8f0;
+    }
+}

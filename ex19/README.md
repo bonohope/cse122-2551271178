@@ -6,16 +6,16 @@
 
 Trang giới thiệu địa danh Mũi Né (Phan Thiết, đồi cát, bờ biển Hòn Rơm). Bài 19 môn CSE122.
 
-- Ảnh đồi cát bên trái chiếm ~1/3 chiều rộng (`float: left`), bo góc, đổ bóng.
-- Tiêu đề chữ `#C9A227` có bóng đổ (`text-shadow`).
-- Khối nội dung viền nét đứt `2px dashed #E07B00`, bo góc, chữ căn đều hai bên.
+- Bố cục 2 cột `300px 1fr` bằng CSS Grid: ảnh đồi cát bên trái, bo góc 8px, đổ bóng.
+- Tiêu đề 28px, chữ `#C9A227` có bóng đổ (`text-shadow`).
+- Khối nội dung viền nét đứt `2px dashed #E07B00`, bo góc 8px, chữ căn đều hai bên.
 - Các từ **Phan Thiết**, **Hòn Rơm** dùng `strong`, tô đỏ `#C62828`.
 - Điện thoại: ảnh nằm trên, chữ bên dưới.
 
 ## Công nghệ
 
 - HTML5: `main`, `figure`, `article`, `strong`
-- CSS3: `float`, `display: flow-root`, `border: dashed`, `text-shadow`, `box-shadow`, media query
+- CSS3: Grid, biến CSS, `border: dashed`, `text-shadow`, `box-shadow`, media query
 
 ## Cấu trúc thư mục
 

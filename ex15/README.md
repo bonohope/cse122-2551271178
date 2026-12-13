@@ -15,6 +15,7 @@ Máy tính bỏ túi viết bằng JavaScript thuần: màn hình hiện **phép
 - Dùng được bàn phím máy tính: số, `+ - * /`, `Enter` (=), `Esc` (C), `Backspace`.
 - Màu: vỏ rộng 320px, nền `#111827`, bo góc 16px; màn hình nền `#022c22`, chữ `#4ade80`; nút số `#25313f`;
   phép tính `#0d6efd`; `=` `#16a34a`; `C` `#dc2626`.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 

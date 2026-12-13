@@ -13,13 +13,13 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 40px 12px;
-    background: #fdf3ea;
+    background: #fff7ed;
     font-family: Arial, Helvetica, sans-serif;
     color: #1f2937;
 }
 
 .the-form {
-    width: 620px;
+    width: 560px;
     max-width: 100%;
     margin: 0 auto;
     padding: 32px 30px;

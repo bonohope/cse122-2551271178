@@ -8,8 +8,12 @@ const thanhCong = document.getElementById("thanh-cong");
 const MAU_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function kiemTraHoTen() {
-    if (oHoTen.value.trim() === "") {
+    const hoTen = oHoTen.value.trim();
+    if (hoTen === "") {
         return "Họ và tên không được để trống";
+    }
+    if (hoTen.length < 2) {
+        return "Họ và tên phải có ít nhất 2 ký tự";
     }
     return "";
 }
@@ -22,9 +26,21 @@ function kiemTraEmail() {
     if (!email.includes("@")) {
         return "Email không hợp lệ (thiếu @)";
     }
+    if (/\s/.test(email)) {
+        return "Email không hợp lệ (có khoảng trắng)";
+    }
+    const [ten, tenMien] = email.split("@");
+    if (ten === "") {
+        return "Email không hợp lệ (thiếu tên trước @)";
+    }
+    if (tenMien === "") {
+        return "Email không hợp lệ (thiếu tên miền)";
+    }
+    if (!tenMien.includes(".")) {
+        return "Email không hợp lệ (thiếu đuôi tên miền, ví dụ .com)";
+    }
     if (!MAU_EMAIL.test(email)) {
-        const tenMien = email.split("@")[1];
-        return tenMien ? "Email không hợp lệ" : "Email không hợp lệ (thiếu tên miền)";
+        return "Email không hợp lệ (sai định dạng tên miền)";
     }
     return "";
 }

@@ -11,7 +11,7 @@ Quy tắc kiểm tra:
 
 | Ô | Điều kiện |
 |---|-----------|
-| Họ và tên | không để trống |
+| Họ và tên | không để trống, ít nhất 2 ký tự |
 | Email | đúng định dạng, kiểm tra bằng biểu thức chính quy `/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/` |
 | Mật khẩu | ít nhất 6 ký tự |
 | Xác nhận mật khẩu | khớp với mật khẩu |
@@ -19,7 +19,7 @@ Quy tắc kiểm tra:
 - Ô sai: viền `#dc2626`, thông báo đỏ “✗ …” ngay dưới ô. Ô hợp lệ: viền `#16a34a`, “✓ Hợp lệ”.
 - Bấm **Đăng ký** khi còn lỗi thì chặn gửi (`preventDefault`) và đưa con trỏ tới ô sai đầu tiên.
 - Kiểm tra lại ngay khi rời ô (`blur`) và khi đang gõ sửa lỗi (`input`).
-- Thẻ form nền `#FFFFFF`, viền `#fed7aa`, bo góc 12px; tiêu đề `#c2410c`; nút nền `#c2410c`.
+- Thẻ form rộng 560px, nền `#FFFFFF`, viền `#fed7aa`, bo góc 12px; tiêu đề `#c2410c`; nút nền `#c2410c`.
 
 ## Công nghệ
 

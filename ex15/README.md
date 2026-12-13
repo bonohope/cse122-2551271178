@@ -13,7 +13,7 @@ Máy tính bỏ túi viết bằng JavaScript thuần: màn hình hiện **phép
 - Xử lý lỗi: chia cho 0 hiện “Lỗi ÷ 0”; làm tròn để `0.1 + 0.2` ra `0.3`.
 - Bấm phép toán hai lần thì đổi phép; một số chỉ có một dấu chấm; ngoặc còn mở được tự đóng.
 - Dùng được bàn phím máy tính: số, `+ - * /`, `Enter` (=), `Esc` (C), `Backspace`.
-- Màu: vỏ `#111827` bo góc 16px; màn hình nền `#022c22`, chữ `#4ade80`; nút số `#25313f`;
+- Màu: vỏ rộng 320px, nền `#111827`, bo góc 16px; màn hình nền `#022c22`, chữ `#4ade80`; nút số `#25313f`;
   phép tính `#0d6efd`; `=` `#16a34a`; `C` `#dc2626`.
 
 ## Công nghệ

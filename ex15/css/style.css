@@ -34,12 +34,12 @@ body {
 }
 
 .may-tinh {
-    width: 380px;
+    width: 320px;
     max-width: 100%;
     padding: 20px;
     background: var(--vo);
     border-radius: 16px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
 .man-hinh {
@@ -66,7 +66,7 @@ body {
 }
 
 .ket-qua {
-    font-size: 40px;
+    font-size: 34px;
     font-weight: bold;
 }
 
@@ -117,4 +117,18 @@ body {
 
 .nut-rong {
     grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .ban-phim {
+        gap: 7px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
 }

@@ -85,7 +85,7 @@ function dinhDang(so) {
 }
 
 function hienDep(chuoi) {
-    return chuoi.replace(/([+×÷]|(?<=[0-9.%)])−)/g, " $1 ");
+    return chuoi.replace(/[+×÷]/g, " $& ").replace(/([0-9.%)])−/g, "$1 − ");
 }
 
 function capNhatManHinh() {

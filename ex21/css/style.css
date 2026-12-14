@@ -25,3 +25,25 @@ body {
         "menu main qc";
     min-height: 100vh;
 }
+
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 24px;
+    background: var(--do) url("../images/Nen_banner.jpg") right center / auto 100% no-repeat;
+}
+
+.banner img {
+    width: 64px;
+    height: 64px;
+}
+
+.ten-he-thong {
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 26px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,49 @@
+:root {
+    --nen: #f1f4ff;
+    --the: #FFFFFF;
+    --vien: #e2e8f0;
+    --nen-nhan: #eef2ff;
+    --chu-nhan: #4338ca;
+    --gia: #1e293b;
+    --chu-phu: #64748b;
+    --chinh: #4f46e5;
+    --nen-nut: #f1f5f9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--nen);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #334155;
+}
+
+.dau-trang {
+    padding: 36px 16px 12px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 6px;
+    color: var(--gia);
+    font-size: 32px;
+}
+
+.dau-trang p {
+    margin: 0;
+    color: var(--chu-phu);
+}
+
+.luoi-goi {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 28px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px 20px 48px;
+}

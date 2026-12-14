@@ -1,0 +1,27 @@
+:root {
+    --do: #C62828;
+    --do-dam: #8E0000;
+    --vang: #FFE082;
+    --vien: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+}

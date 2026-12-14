@@ -47,3 +47,65 @@ body {
     margin: 0 auto;
     padding: 28px 20px 48px;
 }
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 26px;
+    background: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plan:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+}
+
+.nhan {
+    padding: 5px 16px;
+    border-radius: 999px;
+    background: var(--nen-nhan);
+    color: var(--chu-nhan);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.plan h2 {
+    margin: 12px 0 4px;
+    color: var(--gia);
+    font-size: 22px;
+}
+
+.gia {
+    margin: 0 0 14px;
+    color: var(--gia);
+}
+
+.gia .so {
+    font-size: 44px;
+    font-weight: bold;
+}
+
+.gia .don-vi {
+    color: var(--chu-phu);
+    font-size: 15px;
+}
+
+.quyen-loi {
+    flex: 1;
+    list-style: none;
+    margin: 0 0 22px;
+    padding: 0;
+}
+
+.quyen-loi li {
+    padding: 8px 0;
+    font-size: 17px;
+}

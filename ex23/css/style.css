@@ -1,0 +1,40 @@
+:root {
+    --nen: #f5f7fb;
+    --chu-dam: #0f172a;
+    --chu-phu: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--nen);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--chu-dam);
+}
+
+.dau-trang {
+    padding: 36px 16px 8px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 6px;
+    font-size: 32px;
+}
+
+.dau-trang p {
+    margin: 0;
+    color: var(--chu-phu);
+}
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 20px 40px;
+}

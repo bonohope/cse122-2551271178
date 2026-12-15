@@ -109,3 +109,25 @@ body {
     padding: 8px 0;
     font-size: 17px;
 }
+
+.nut {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    background: var(--nen-nut);
+    color: var(--gia);
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.nut:hover {
+    background: #e2e8f0;
+}
+
+.nut:focus-visible {
+    outline: 3px solid var(--chinh);
+    outline-offset: 2px;
+}

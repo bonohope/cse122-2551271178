@@ -47,3 +47,29 @@ body {
     font-weight: bold;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
+
+.menu-doc {
+    grid-area: menu;
+    background: linear-gradient(to bottom, var(--do), var(--do-dam));
+}
+
+.menu-doc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-doc a {
+    display: block;
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu-doc a:hover,
+.menu-doc a:focus-visible,
+.menu-doc a[aria-current="page"] {
+    background: rgba(0, 0, 0, 0.2);
+}

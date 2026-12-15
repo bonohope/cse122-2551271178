@@ -90,3 +90,40 @@ body {
 .cong-gat[aria-checked="true"] .cham-tron {
     transform: translateX(32px);
 }
+
+.the {
+    margin-bottom: 18px;
+    padding: 18px 28px;
+    background: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px var(--bong);
+    transition: background-color 0.4s, border-color 0.4s;
+}
+
+.the h2 {
+    margin: 0 0 8px;
+    color: var(--nhan);
+    font-size: 21px;
+    transition: color 0.4s;
+}
+
+.the p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--nen-code);
+    font-family: Consolas, "Courier New", monospace;
+    transition: background-color 0.4s;
+}
+
+.trang-thai {
+    margin: 0;
+    color: var(--chu-phu);
+    font-size: 15px;
+}

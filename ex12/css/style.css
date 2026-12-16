@@ -152,13 +152,28 @@ body {
     text-align: center;
 }
 
-@media (max-width: 400px) {
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 20px 14px;
+    }
+
     #form-lich {
         flex-wrap: wrap;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .o-nhap {
+        flex: 1 1 70px;
+    }
+
+    .o-nhap input,
+    #nam {
+        width: 100%;
     }
 
     #form-lich button {
-        align-self: center;
+        flex: 1 1 100%;
     }
 }
 

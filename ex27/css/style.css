@@ -28,3 +28,9 @@
 .dialog-body p:last-child {
     margin-bottom: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+    }
+}

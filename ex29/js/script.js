@@ -46,6 +46,19 @@ const veBang = () => {
         .join("");
 };
 
+const datKhoa = (nut, biKhoa) => {
+    nut.parentElement.classList.toggle("disabled", biKhoa);
+    if (biKhoa) {
+        nut.removeAttribute("href");
+        nut.setAttribute("role", "link");
+        nut.setAttribute("aria-disabled", "true");
+    } else {
+        nut.setAttribute("href", "#");
+        nut.removeAttribute("role");
+        nut.removeAttribute("aria-disabled");
+    }
+};
+
 const capNhatNut = () => {
     cacNut.forEach((nut) => {
         const { trang } = nut.dataset;
@@ -54,9 +67,7 @@ const capNhatNut = () => {
             || (trang === "sau" && trangHienTai === SO_TRANG);
 
         nut.parentElement.classList.toggle("active", dangChon);
-        nut.parentElement.classList.toggle("disabled", biKhoa);
-        nut.setAttribute("aria-disabled", String(biKhoa));
-        nut.tabIndex = biKhoa ? -1 : 0;
+        datKhoa(nut, biKhoa);
         if (dangChon) {
             nut.setAttribute("aria-current", "page");
         } else {

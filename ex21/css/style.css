@@ -73,3 +73,54 @@ body {
 .menu-doc a[aria-current="page"] {
     background: rgba(0, 0, 0, 0.2);
 }
+
+.noi-dung {
+    grid-area: main;
+    padding: 20px 26px;
+    background: #FFFFFF;
+}
+
+.noi-dung h1 {
+    margin: 6px 0 16px;
+    color: var(--do);
+    font-size: 28px;
+}
+
+.menu-con {
+    margin-bottom: 22px;
+    padding: 12px 20px;
+    background: var(--vang);
+    color: #222;
+    border-radius: 6px;
+}
+
+.menu-con ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 28px;
+    margin: 0;
+    padding-left: 18px;
+}
+
+.menu-con a {
+    color: #222;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu-con a:hover,
+.menu-con a:focus-visible {
+    color: var(--do);
+    text-decoration: underline;
+}
+
+.hop-noi-dung {
+    padding: 16px 20px 24px;
+    border: 1px solid var(--vien);
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+.mau {
+    text-align: center;
+}

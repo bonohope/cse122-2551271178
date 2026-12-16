@@ -33,6 +33,13 @@ congGat.addEventListener("click", () => {
     luuCheDo(dangToi ? "toi" : "sang");
 });
 
+const cheDoMay = window.matchMedia("(prefers-color-scheme: dark)");
+
+cheDoMay.addEventListener("change", (event) => {
+    if (!docCheDo()) {
+        datCheDo(event.matches);
+    }
+});
+
 const daLuu = docCheDo();
-const mayDangToi = window.matchMedia("(prefers-color-scheme: dark)").matches;
-datCheDo(daLuu ? daLuu === "toi" : mayDangToi);
+datCheDo(daLuu ? daLuu === "toi" : cheDoMay.matches);

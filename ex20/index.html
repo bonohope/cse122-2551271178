@@ -9,14 +9,18 @@
 </head>
 <body>
     <main class="trang">
-        <h1 class="tieu-de">Hiệu ứng ảnh với CSS Filter</h1>
+        <header>
+            <h1 class="tieu-de">Hiệu ứng ảnh với CSS Filter</h1>
+        </header>
 
-        <div class="khung-anh">
-            <img src="images/hoahong.gif" alt="Bông hoa hồng" id="anh-hoa" class="anh-hoa hu-gray" width="400" height="400">
-            <div class="dong-chu">Special For You</div>
-        </div>
+        <section aria-label="Ảnh đang áp hiệu ứng">
+            <div class="khung-anh">
+                <img src="images/hoahong.gif" alt="Bông hoa hồng" id="anh-hoa" class="anh-hoa hu-gray" width="240" height="240">
+                <div class="dong-chu">Special For You</div>
+            </div>
+        </section>
 
-        <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
+        <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh" aria-controls="anh-hoa">
             <button type="button" data-hieu-ung="gray" aria-pressed="true">Gray</button>
             <button type="button" data-hieu-ung="xray" aria-pressed="false">Xray</button>
             <button type="button" data-hieu-ung="invert" aria-pressed="false">Invert</button>
@@ -32,7 +36,9 @@
             <button type="button" data-hieu-ung="alpha" aria-pressed="false">Alpha</button>
         </div>
 
-        <p class="ghi-chu">Hiệu ứng đang dùng: <code id="ten-hieu-ung">filter: grayscale(1)</code></p>
+        <footer>
+            <p class="ghi-chu" aria-live="polite">Hiệu ứng đang dùng: <code id="ten-hieu-ung">filter: grayscale(1)</code></p>
+        </footer>
     </main>
 
     <svg class="an-di" aria-hidden="true" focusable="false">

@@ -66,10 +66,15 @@ form.addEventListener("submit", (event) => {
         return;
     }
 
+    if (!Number.isInteger(ngay) || ngay < 1 || ngay > 31) {
+        baoLoi("Ngày phải là số nguyên từ 1 đến 31.", oNgay);
+        return;
+    }
+
     const d = taoNgay(ngay, thang, nam);
     // Ngày không tồn tại (vd 31/4, 29/2/2025) sẽ bị Date đẩy sang tháng sau
-    if (!Number.isInteger(ngay) || ngay < 1 || d.getMonth() !== thang - 1) {
-        baoLoi(`Tháng ${thang}/${nam} không có ngày ${oNgay.value}.`, oNgay);
+    if (d.getMonth() !== thang - 1) {
+        baoLoi(`Tháng ${thang}/${nam} không có ngày ${ngay}.`, oNgay);
         return;
     }
 

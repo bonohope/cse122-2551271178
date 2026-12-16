@@ -2,6 +2,7 @@
     --vang: #C9A227;
     --cam: #E07B00;
     --do: #C62828;
+    --chu-phu: #666;
     --bo-goc: 8px;
     --co-tieu-de: 28px;
 }
@@ -37,6 +38,14 @@ body {
     height: auto;
     border-radius: var(--bo-goc);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.anh-doi-cat figcaption {
+    margin-top: 10px;
+    color: var(--chu-phu);
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
 }
 
 .noi-dung h1 {

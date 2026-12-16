@@ -5,6 +5,12 @@
     --nen-xoa: #fde2e2;
     --chu-xoa: #b91c1c;
     --chu-phu: #6b7280;
+    --chu: #111;
+    --chu-xong: #9ca3af;
+    --nen-trang: #f3f4f8;
+    --nen-the: #FFFFFF;
+    --vien-nhap: #ddd6fe;
+    --nen-xoa-dam: #fbcaca;
 }
 
 * {
@@ -15,9 +21,9 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 40px 12px;
-    background: #f3f4f8;
+    background: var(--nen-trang);
     font-family: Arial, Helvetica, sans-serif;
-    color: #111;
+    color: var(--chu);
 }
 
 .an-di {
@@ -33,7 +39,7 @@ body {
     width: 600px;
     max-width: 100%;
     margin: 0 auto;
-    background: #FFFFFF;
+    background: var(--nen-the);
     border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
     overflow: hidden;
@@ -67,8 +73,10 @@ body {
     flex: 1;
     min-width: 0;
     padding: 11px 14px;
-    border: 1px solid #ddd6fe;
+    border: 1px solid var(--vien-nhap);
     border-radius: 8px;
+    background: var(--nen-the);
+    color: var(--chu);
     font-size: 15px;
 }
 
@@ -145,7 +153,7 @@ body {
 }
 
 .viec.xong label {
-    color: #9ca3af;
+    color: var(--chu-xong);
     text-decoration: line-through;
 }
 
@@ -162,7 +170,7 @@ body {
 
 .nut-xoa:hover,
 .nut-xoa:focus-visible {
-    background: #fbcaca;
+    background: var(--nen-xoa-dam);
 }
 
 .trong {
@@ -185,5 +193,20 @@ body {
     .dem-viec {
         padding-left: 16px;
         padding-right: 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --tim-nhat: #3b3257;
+        --nen-xoa: #4c1d1d;
+        --nen-xoa-dam: #7f1d1d;
+        --chu-xoa: #fecaca;
+        --chu-phu: #a1a1aa;
+        --chu: #f4f4f5;
+        --chu-xong: #a1a1aa;
+        --nen-trang: #14121b;
+        --nen-the: #1f1b2b;
+        --vien-nhap: #4c4270;
     }
 }

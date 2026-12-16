@@ -77,6 +77,20 @@ body {
     outline-offset: 3px;
 }
 
+.chan-trang {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px 32px;
+    color: var(--chu-phu);
+    font-size: 14px;
+    text-align: center;
+}
+
+.chan-trang p {
+    margin: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .o-anh img {
         transition: none;

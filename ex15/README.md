@@ -21,7 +21,22 @@ Máy tính bỏ túi viết bằng JavaScript thuần: màn hình hiện **phép
 
 - HTML5: `main`, `output`, `button`, thuộc tính `data-*`
 - CSS3: Grid 4 cột, `grid-column: span 2`, biến CSS, `:focus-visible`
-- JavaScript: sự kiện `click` (event delegation) và `keydown`, xử lý chuỗi, `try…catch`
+- JavaScript: arrow function, sự kiện `click` (event delegation) và `keydown`, biểu thức chính quy, `try…catch`
+
+## Kiểm thử
+
+| Nhập | Kết quả |
+|------|---------|
+| `12 + 8 × 3 =` | 36 (nhân trước, cộng sau) |
+| `( 2 + 3 ) × 4 =` | 20 |
+| `0.1 + 0.2 =` | 0.3 |
+| `200 × 10 % =` | 20 |
+| `5 ÷ 0 =` | Lỗi ÷ 0 |
+| `( 2 + 3 =` | 5 (tự đóng ngoặc) |
+| `3 + × 4 =` | 12 (đổi phép `+` thành `×`) |
+| `1 . 2 . 3 =` | 1.23 (bỏ dấu chấm thừa) |
+| `8 ÷ 4 =` rồi `+ 1 =` | 3 (tính tiếp từ kết quả) |
+| Bàn phím: `7 * 8 Enter` | 56 |
 
 ## Cấu trúc thư mục
 
@@ -34,17 +49,20 @@ ex15/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex15/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex15` ở thư mục gốc.
+2. Mở thư mục `ex15/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex15/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex15` ở thư mục gốc.
+- Bấm nút trên màn hình hoặc dùng bàn phím: số, `+ - * /`, `( )`, `%`, `Enter` (=), `Esc` (C), `Backspace`.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex15/
 
 ## Author / Contact
 
@@ -52,3 +70,7 @@ ex15/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

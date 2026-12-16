@@ -31,6 +31,17 @@
     transform: translateY(-4px);
 }
 
+@media (max-width: 575.98px) {
+    .container .p-7 {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .container .fs-3xl {
+        font-size: 1.75rem;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .card {
         transition: none;

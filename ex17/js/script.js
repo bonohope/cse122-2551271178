@@ -7,7 +7,7 @@ const thanhCong = document.getElementById("thanh-cong");
 
 const MAU_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-function kiemTraHoTen() {
+const kiemTraHoTen = () => {
     const hoTen = oHoTen.value.trim();
     if (hoTen === "") {
         return "Họ và tên không được để trống";
@@ -16,9 +16,9 @@ function kiemTraHoTen() {
         return "Họ và tên phải có ít nhất 2 ký tự";
     }
     return "";
-}
+};
 
-function kiemTraEmail() {
+const kiemTraEmail = () => {
     const email = oEmail.value.trim();
     if (email === "") {
         return "Vui lòng nhập email";
@@ -43,16 +43,16 @@ function kiemTraEmail() {
         return "Email không hợp lệ (sai định dạng tên miền)";
     }
     return "";
-}
+};
 
-function kiemTraMatKhau() {
+const kiemTraMatKhau = () => {
     if (oMatKhau.value.length < 6) {
         return "Mật khẩu phải có ít nhất 6 ký tự";
     }
     return "";
-}
+};
 
-function kiemTraXacNhan() {
+const kiemTraXacNhan = () => {
     if (oXacNhan.value === "") {
         return "Vui lòng nhập lại mật khẩu";
     }
@@ -60,18 +60,18 @@ function kiemTraXacNhan() {
         return "Mật khẩu xác nhận không khớp";
     }
     return "";
-}
+};
 
-function hienKetQua(o, loi) {
+const hienKetQua = (o, loi) => {
     const thongBao = document.getElementById(o.getAttribute("aria-describedby"));
     o.classList.toggle("loi", loi !== "");
     o.classList.toggle("hop-le", loi === "");
     thongBao.classList.toggle("loi", loi !== "");
     thongBao.classList.toggle("hop-le", loi === "");
     o.setAttribute("aria-invalid", loi !== "" ? "true" : "false");
-    thongBao.textContent = loi !== "" ? "✗ " + loi : "✓ Hợp lệ";
+    thongBao.textContent = loi !== "" ? `✗ ${loi}` : "✓ Hợp lệ";
     return loi === "";
-}
+};
 
 const cacO = [
     { o: oHoTen, kiemTra: kiemTraHoTen },
@@ -80,13 +80,13 @@ const cacO = [
     { o: oXacNhan, kiemTra: kiemTraXacNhan }
 ];
 
-cacO.forEach(function (muc) {
-    muc.o.addEventListener("blur", function () {
+cacO.forEach((muc) => {
+    muc.o.addEventListener("blur", () => {
         if (muc.o.value !== "") {
             hienKetQua(muc.o, muc.kiemTra());
         }
     });
-    muc.o.addEventListener("input", function () {
+    muc.o.addEventListener("input", () => {
         thanhCong.hidden = true;
         if (muc.o.classList.contains("loi") || muc.o.classList.contains("hop-le")) {
             hienKetQua(muc.o, muc.kiemTra());
@@ -97,11 +97,11 @@ cacO.forEach(function (muc) {
     });
 });
 
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
 
     let oSaiDauTien = null;
-    cacO.forEach(function (muc) {
+    cacO.forEach((muc) => {
         const hopLe = hienKetQua(muc.o, muc.kiemTra());
         if (!hopLe && oSaiDauTien === null) {
             oSaiDauTien = muc.o;
@@ -114,6 +114,6 @@ form.addEventListener("submit", function (event) {
         return;
     }
 
-    thanhCong.textContent = "Đăng ký thành công! Chào mừng " + oHoTen.value.trim() + ".";
+    thanhCong.textContent = `Đăng ký thành công! Chào mừng ${oHoTen.value.trim()}.`;
     thanhCong.hidden = false;
 });

@@ -22,3 +22,17 @@
     justify-content: center;
     align-items: center;
 }
+
+@media (max-width: 576px) {
+    :root {
+        --table-min-width: 560px;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+}

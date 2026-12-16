@@ -23,8 +23,10 @@ môn CSE122, viết bằng HTML5, CSS3 và JavaScript thuần.
   `display: flex; gap: 10px`, 3 ô nhập số có `label` và nút “In lịch”.
   Sự kiện `submit` gọi `event.preventDefault()` để chặn tải lại trang.
 - Khi mở trang, lịch hiển thị sẵn **ngày hôm nay**.
-- Kiểm tra dữ liệu: tháng phải từ 1 đến 12, năm từ 1 đến 9999, ngày phải có thật
+- Kiểm tra dữ liệu: ngày từ 1 đến 31, tháng từ 1 đến 12, năm từ 1 đến 9999 và ngày phải có thật
   (31/4 hay 29/2/2025 sẽ báo lỗi và ô sai được tô viền đỏ).
+- Màn hình ≤ 480px: các ô nhập tự giãn, nút **In lịch** xuống hàng riêng.
+- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
 - Khung chính `main.khung-bai` rộng 420px, nền `rgba(255,255,255,0.94)`, bo góc 10px,
   đổ bóng, nằm giữa trang trên ảnh nền lặp `images/Nen.gif`.
 
@@ -44,26 +46,26 @@ ex12/
     └── demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex12/`.
-3. Mở `index.html` bằng trình duyệt hoặc dùng extension **Live Server** trong VS Code
-   (hoặc `npm run ex12` ở thư mục gốc).
-4. Nhập Ngày, Tháng, Năm rồi bấm **In lịch** (hoặc nhấn Enter).
+2. Mở thư mục `ex12/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex12/
+## Usage
 
-- Tự chuyển sang **giao diện tối** theo cài đặt của máy (`prefers-color-scheme: dark`).
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex12` ở thư mục gốc.
+- Nhập Ngày, Tháng, Năm rồi bấm **In lịch** (hoặc nhấn Enter).
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex12/
 
 ## Công nghệ
 
 - HTML5: `main`, `form`, `label`, `input type="number"`, `aria-live`
 - CSS3: biến CSS, Flexbox, ảnh nền lặp, `rgba()`, `box-shadow`, `:focus-visible`, media query
-- JavaScript: `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat`, sự kiện `submit`,
+- JavaScript: arrow function, `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat`, sự kiện `submit`,
   `event.preventDefault()`
 
 ## Author / Contact
@@ -72,3 +74,7 @@ ex12/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

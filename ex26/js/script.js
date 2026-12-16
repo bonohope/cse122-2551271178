@@ -2,33 +2,38 @@ const form = document.getElementById("frmClb");
 const ketQua = document.getElementById("ketQua");
 const cacOChu = form.querySelectorAll("input.form-control, textarea");
 
-form.addEventListener("submit", (e) => {
-    e.preventDefault();
+const anThongBao = () => {
+    ketQua.classList.add("d-none");
+};
 
+const hienThongBao = (noiDung) => {
+    ketQua.textContent = noiDung;
+    ketQua.classList.remove("d-none");
+};
+
+const xayDungThongBao = (duLieu) => {
+    const [hoTen, maSv, lop, kyNang] = ["hoTen", "maSv", "lop", "kn"].map((ten) => duLieu.get(ten));
+    return `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+};
+
+const boKhoangTrangThua = () => {
     cacOChu.forEach((o) => {
         o.value = o.value.trim();
     });
+};
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    boKhoangTrangThua();
 
     if (!form.checkValidity()) {
-        ketQua.classList.add("d-none");
+        anThongBao();
         form.reportValidity();
         return;
     }
 
-    const duLieu = new FormData(form);
-    const hoTen = duLieu.get("hoTen");
-    const maSv = duLieu.get("maSv");
-    const lop = duLieu.get("lop");
-    const kyNang = duLieu.get("kn");
-
-    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
-    ketQua.classList.remove("d-none");
+    hienThongBao(xayDungThongBao(new FormData(form)));
 });
 
-form.addEventListener("reset", () => {
-    ketQua.classList.add("d-none");
-});
-
-form.addEventListener("input", () => {
-    ketQua.classList.add("d-none");
-});
+form.addEventListener("reset", anThongBao);
+form.addEventListener("input", anThongBao);

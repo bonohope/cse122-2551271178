@@ -1,8 +1,24 @@
+:root {
+    --table-min-width: 640px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
 .table {
-    min-width: 640px;
+    min-width: var(--table-min-width);
 }
 
 .table th,
 .table td {
     white-space: nowrap;
+}
+
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
 }

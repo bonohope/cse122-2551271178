@@ -1,14 +1,24 @@
+:root {
+    --rong-trang: 900px;
+    --cao-anh: 360px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
 .container {
-    max-width: 900px;
+    max-width: var(--rong-trang);
 }
 
 .carousel-item img {
-    height: 360px;
+    height: var(--cao-anh);
     object-fit: cover;
 }
 
 @media (max-width: 576px) {
-    .carousel-item img {
-        height: 260px;
+    :root {
+        --cao-anh: 260px;
     }
 }

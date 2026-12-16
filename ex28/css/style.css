@@ -29,3 +29,9 @@
         --cao-anh: 260px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+    }
+}

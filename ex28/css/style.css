@@ -17,6 +17,13 @@
     object-fit: cover;
 }
 
+.nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
 @media (max-width: 576px) {
     :root {
         --cao-anh: 260px;

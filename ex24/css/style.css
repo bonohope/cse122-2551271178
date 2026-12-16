@@ -171,3 +171,24 @@ body {
         transform: translateY(-6px);
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #0f172a;
+        --the: #1e293b;
+        --vien: #334155;
+        --nen-nhan: #312e81;
+        --chu-nhan: #c7d2fe;
+        --gia: #f1f5f9;
+        --chu-phu: #94a3b8;
+        --nen-nut: #334155;
+    }
+
+    body {
+        color: #cbd5e1;
+    }
+
+    .nut:hover {
+        background: #475569;
+    }
+}

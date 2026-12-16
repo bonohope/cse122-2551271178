@@ -1,5 +1,20 @@
+:root {
+    --nen-trang: #f6f7f8;
+    --cao-anh: 180px;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
+.navbar > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
 .card-img-top {
-    height: 180px;
+    height: var(--cao-anh);
     object-fit: cover;
 }
 

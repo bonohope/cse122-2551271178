@@ -2,3 +2,7 @@
     height: 175px;
     object-fit: cover;
 }
+
+.dialog-body p:last-child {
+    margin-bottom: 0;
+}

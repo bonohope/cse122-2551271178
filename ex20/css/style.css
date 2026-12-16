@@ -202,3 +202,14 @@ body {
         font-size: 14px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .anh-hoa,
+    .thanh-nut button {
+        transition: none;
+    }
+
+    .hu-mask {
+        animation: none;
+    }
+}

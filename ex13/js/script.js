@@ -1,11 +1,14 @@
-function hienSo(so, idChuc, idDonVi) {
+const dongHo = document.getElementById("dong-ho");
+const loiChao = document.getElementById("loi-chao");
+
+const hienSo = (so, idChuc, idDonVi) => {
     const chuc = Math.floor(so / 10);
     const donVi = so % 10;
-    document.getElementById(idChuc).src = "images/0" + chuc + ".gif";
-    document.getElementById(idDonVi).src = "images/0" + donVi + ".gif";
-}
+    document.getElementById(idChuc).src = `images/0${chuc}.gif`;
+    document.getElementById(idDonVi).src = `images/0${donVi}.gif`;
+};
 
-function layLoiChao(gio) {
+const layLoiChao = (gio) => {
     if (gio < 12) {
         return "Chào buổi sáng!";
     }
@@ -13,13 +16,11 @@ function layLoiChao(gio) {
         return "Chào buổi chiều!";
     }
     return "Chào buổi tối!";
-}
+};
 
-function haiChuSo(so) {
-    return String(so).padStart(2, "0");
-}
+const haiChuSo = (so) => String(so).padStart(2, "0");
 
-function capNhatDongHo() {
+const capNhatDongHo = () => {
     const bayGio = new Date();
     const gio = bayGio.getHours();
     const phut = bayGio.getMinutes();
@@ -29,12 +30,10 @@ function capNhatDongHo() {
     hienSo(phut, "phut-chuc", "phut-donvi");
     hienSo(giay, "giay-chuc", "giay-donvi");
 
-    document.getElementById("dong-ho").setAttribute(
-        "aria-label",
-        "Bây giờ là " + haiChuSo(gio) + ":" + haiChuSo(phut) + ":" + haiChuSo(giay)
-    );
-    document.getElementById("loi-chao").textContent = layLoiChao(gio);
-}
+    const gioPhutGiay = [gio, phut, giay].map(haiChuSo).join(":");
+    dongHo.setAttribute("aria-label", `Bây giờ là ${gioPhutGiay}`);
+    loiChao.textContent = layLoiChao(gio);
+};
 
 capNhatDongHo();
 setInterval(capNhatDongHo, 1000);

@@ -55,6 +55,18 @@ body {
     font-size: 30px;
 }
 
+.khu-gat {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 10px;
+}
+
+.nhan-gat {
+    color: var(--chu-phu);
+    font-size: 15px;
+}
+
 .cong-gat {
     position: relative;
     flex: none;

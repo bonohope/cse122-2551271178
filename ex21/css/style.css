@@ -141,3 +141,24 @@ body {
     border-radius: 6px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
+
+@media (max-width: 1100px) {
+    .banner {
+        background-image: none;
+    }
+}
+
+@media (max-width: 900px) {
+    .bo-cuc {
+        grid-template-columns: 200px 1fr;
+        grid-template-areas:
+            "banner banner"
+            "menu main"
+            "menu qc";
+    }
+
+    .quang-cao {
+        flex-direction: row;
+        justify-content: center;
+    }
+}

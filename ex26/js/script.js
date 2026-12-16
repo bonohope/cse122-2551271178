@@ -6,6 +6,7 @@ form.addEventListener("submit", (e) => {
 
     if (!form.checkValidity()) {
         ketQua.classList.add("d-none");
+        form.reportValidity();
         return;
     }
 

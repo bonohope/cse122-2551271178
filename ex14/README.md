@@ -17,7 +17,7 @@ Fansipan, Đồng bằng sông Cửu Long, Động Phong Nha. Bài 14 môn CSE12
 
 ## Công nghệ
 
-- HTML5: `header`, `main`, `article`, `footer`
+- HTML5: `header`, `main`, `article`, `footer`, `loading="lazy"`, `fetchpriority`
 - CSS3: Grid, Flexbox, `:nth-child(even)`, `aspect-ratio`, `object-fit`, media query
 - JavaScript: nút “↑ Đầu trang” hiện khi cuộn xuống, sự kiện `scroll` và `click`, `scrollTo`
 
@@ -38,17 +38,20 @@ ex14/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex14/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex14` ở thư mục gốc.
+2. Mở thư mục `ex14/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex14/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex14` ở thư mục gốc.
+- Cuộn xuống để hiện nút **↑ Đầu trang**; thu hẹp cửa sổ dưới 900px để thấy bố cục ảnh – chữ so le.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex14/
 
 ## Author / Contact
 
@@ -56,3 +59,7 @@ ex14/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

@@ -90,3 +90,19 @@ body {
         transition: none;
     }
 }
+
+@media (max-width: 900px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+
+    .dau-trang h1 {
+        font-size: 24px;
+    }
+}

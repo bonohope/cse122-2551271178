@@ -10,6 +10,7 @@
 </head>
 <body class="bg-1">
     <main class="container py-7">
+        <h1 class="visually-hidden">Sản phẩm du lịch Việt Nam</h1>
         <h2 class="text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
 
         <div class="row g-7">
@@ -45,22 +46,25 @@
             </div>
         </div>
 
-        <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
-            <details class="accordion-item" name="ac" open>
-                <summary class="accordion-header">
-                    Kinh nghiệm du lịch
-                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
-                </summary>
-                <div class="accordion-body">Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.</div>
-            </details>
-            <details class="accordion-item" name="ac">
-                <summary class="accordion-header">
-                    Chi phí dự kiến
-                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
-                </summary>
-                <div class="accordion-body">Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.</div>
-            </details>
-        </div>
+        <section aria-labelledby="hoi-dap">
+            <h3 class="visually-hidden" id="hoi-dap">Câu hỏi thường gặp</h3>
+            <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
+                <details class="accordion-item" name="ac" open>
+                    <summary class="accordion-header">
+                        Kinh nghiệm du lịch
+                        <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+                    </summary>
+                    <div class="accordion-body">Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.</div>
+                </details>
+                <details class="accordion-item" name="ac">
+                    <summary class="accordion-header">
+                        Chi phí dự kiến
+                        <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg>
+                    </summary>
+                    <div class="accordion-body">Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.</div>
+                </details>
+            </div>
+        </section>
     </main>
 
     <dialog class="dialog" id="md" aria-labelledby="mdTitle">

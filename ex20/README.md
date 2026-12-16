@@ -26,15 +26,16 @@
 
 ## Công nghệ
 
-- HTML5: `button`, `aria-pressed`, SVG `filter`
+- HTML5: `header`, `section`, `footer`, `button`, `aria-pressed`, `aria-controls`, SVG `filter`
 - CSS3: `filter`, `transform`, `mask-image`, `background-clip: text`, `transition`
-- JavaScript: event delegation, `classList`, `dataset`
+- JavaScript: arrow function, template literal, event delegation, `classList`, `dataset`
 
 ## Ghi chú tương thích
 
 - Nút Wave cần trình duyệt hỗ trợ bộ lọc SVG, nút Mask cần `mask-image`: dùng bản mới của
   Chrome, Edge hoặc Firefox.
-- Nếu máy bật chế độ giảm chuyển động, sóng của nút Wave đứng yên.
+- Nếu máy bật chế độ giảm chuyển động (`prefers-reduced-motion`), sóng của nút Wave đứng yên và ảnh
+  đổi hiệu ứng ngay, không chạy `transition`.
 
 ## Cấu trúc thư mục
 
@@ -48,17 +49,20 @@ ex20/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex20/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex20` ở thư mục gốc.
+2. Mở thư mục `ex20/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex20/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex20` ở thư mục gốc.
+- Bấm một trong 13 nút để áp hiệu ứng; dòng dưới cùng cho biết câu lệnh CSS đang dùng.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex20/
 
 ## Author / Contact
 
@@ -66,3 +70,7 @@ ex20/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

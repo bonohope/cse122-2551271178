@@ -10,6 +10,8 @@ Trang chủ CSE.TLU Travel giới thiệu 3 điểm đến. Bài 25 môn CSE122.
 - Khối Hero nền trắng, bo góc, bóng nhẹ.
 - Lưới `row g-7` + `md:col-4`: 3 cột từ 768px, điện thoại 1 cột. Ba thẻ cao bằng nhau, ảnh cao 180px `object-fit: cover`.
 - Chân trang nền đen, chữ trắng.
+- `css/style.css` khai báo biến trong `:root` (màu nền, chiều cao ảnh); điện thoại thu nhỏ khối Hero.
+- Tự chuyển sang giao diện tối theo cài đặt của máy (`prefers-color-scheme: dark`).
 
 ## Công nghệ
 
@@ -30,17 +32,20 @@ ex25/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex25/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex25` ở thư mục gốc.
+2. Mở thư mục `ex25/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex25/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex25` ở thư mục gốc.
+- Thu hẹp cửa sổ dưới 1024px để thấy nút hamburger, bấm vào thì menu trượt ra từ bên phải.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex25/
 
 ## Author / Contact
 
@@ -48,3 +53,7 @@ ex25/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

@@ -21,7 +21,7 @@ môn CSE122 (Chương 2 – JavaScript).
 
 - HTML5: `main`, `img`, `role="timer"`
 - CSS3: Flexbox, biến CSS, `image-rendering: pixelated`, media query
-- JavaScript: `Date`, `getHours/getMinutes/getSeconds`, `setInterval`, đổi `src` của ảnh
+- JavaScript: arrow function, template literal, `Date`, `getHours/getMinutes/getSeconds`, `setInterval`, đổi `src` của ảnh
 
 ## Cấu trúc thư mục
 
@@ -45,17 +45,20 @@ ex13/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex13/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex13` ở thư mục gốc.
+2. Mở thư mục `ex13/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex13/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex13` ở thư mục gốc.
+- Mở trang là đồng hồ tự chạy theo giờ của máy, không cần thao tác gì.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex13/
 
 ## Author / Contact
 
@@ -63,3 +66,7 @@ ex13/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

@@ -2,7 +2,9 @@
     --vang: #C9A227;
     --cam: #E07B00;
     --do: #C62828;
+    --chu: #222;
     --chu-phu: #666;
+    --nen-trang: #FFFFFF;
     --bo-goc: 8px;
     --co-tieu-de: 28px;
 }
@@ -13,8 +15,8 @@
 
 body {
     margin: 0;
-    background: #FFFFFF;
-    color: #222;
+    background: var(--nen-trang);
+    color: var(--chu);
     font-family: "Times New Roman", Times, serif;
 }
 
@@ -81,5 +83,15 @@ body {
 
     .khung-chu {
         padding: 8px 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --vang: #e6c04a;
+        --do: #ff8a80;
+        --chu: #eceae4;
+        --chu-phu: #b8b4aa;
+        --nen-trang: #1b1a17;
     }
 }

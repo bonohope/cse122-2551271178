@@ -21,6 +21,7 @@ const SO_TRANG = Math.ceil(SINH_VIEN.length / SO_DONG);
 
 const thanBang = document.getElementById("than-bang");
 const phanTrang = document.getElementById("phan-trang");
+const thongBao = document.getElementById("thong-bao");
 const cacNut = [...phanTrang.querySelectorAll(".page-link")];
 let trangHienTai = 1;
 
@@ -76,4 +77,5 @@ phanTrang.addEventListener("click", (event) => {
     trangHienTai = Math.min(Math.max(trangMoi, 1), SO_TRANG);
     veBang();
     capNhatNut();
+    thongBao.textContent = `Trang ${trangHienTai} trên ${SO_TRANG}`;
 });

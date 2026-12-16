@@ -1,9 +1,22 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
 .sidebar {
-    width: 230px;
+    flex-shrink: 0;
+    width: var(--sidebar-width);
 }
 
 .progress {
-    --bs-progress-height: 6px;
+    --bs-progress-height: var(--progress-height);
+    height: var(--progress-height);
+    margin-top: 0.5rem;
 }
 
 @media (max-width: 767.98px) {

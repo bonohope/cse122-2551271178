@@ -131,3 +131,28 @@ body {
     outline: 3px solid var(--chinh);
     outline-offset: 2px;
 }
+
+.plan.hot {
+    border: 2px solid var(--chinh);
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(79, 70, 229, 0.22);
+}
+
+.plan.hot:hover {
+    transform: translateY(-16px);
+}
+
+.plan.hot .nut {
+    background: var(--chinh);
+    color: #FFFFFF;
+}
+
+.plan.hot .nut:hover {
+    background: #4338ca;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan {
+        transition: none;
+    }
+}

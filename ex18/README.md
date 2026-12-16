@@ -32,17 +32,20 @@ ex18/
 └── screenshots/demo.png
 ```
 
-## Installation / Usage
+## Installation
 
 1. Clone repository:
    ```bash
    git clone https://github.com/bonohope/cse122-2551271178.git
    ```
-2. Mở thư mục `ex18/`.
-3. Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
-   hoặc chạy `npm run ex18` ở thư mục gốc.
+2. Mở thư mục `ex18/` bằng VS Code.
 
-**Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex18/
+## Usage
+
+- Mở `index.html` bằng trình duyệt, dùng extension **Live Server** trong VS Code,
+  hoặc chạy `npm run ex18` ở thư mục gốc.
+- Mở trang là xem được ngay; thu hẹp cửa sổ dưới 600px để thấy ảnh và danh sách chuyển về 1 cột.
+- **Demo trực tiếp (GitHub Pages):** https://bonohope.github.io/cse122-2551271178/ex18/
 
 ## Author / Contact
 
@@ -50,3 +53,7 @@ ex18/
 - MSSV: 2551271178
 - Môn học: CSE122
 - GitHub: [bonohope](https://github.com/bonohope)
+
+## License
+
+Mã nguồn dùng cho mục đích học tập – môn CSE122. Hình ảnh thuộc về tác giả gốc.

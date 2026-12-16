@@ -1,8 +1,13 @@
 const form = document.getElementById("frmClb");
 const ketQua = document.getElementById("ketQua");
+const cacOChu = form.querySelectorAll("input.form-control, textarea");
 
 form.addEventListener("submit", (e) => {
     e.preventDefault();
+
+    cacOChu.forEach((o) => {
+        o.value = o.value.trim();
+    });
 
     if (!form.checkValidity()) {
         ketQua.classList.add("d-none");
@@ -11,8 +16,8 @@ form.addEventListener("submit", (e) => {
     }
 
     const duLieu = new FormData(form);
-    const hoTen = duLieu.get("hoTen").trim();
-    const maSv = duLieu.get("maSv").trim();
+    const hoTen = duLieu.get("hoTen");
+    const maSv = duLieu.get("maSv");
     const lop = duLieu.get("lop");
     const kyNang = duLieu.get("kn");
 

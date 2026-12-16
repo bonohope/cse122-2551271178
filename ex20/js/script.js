@@ -18,19 +18,19 @@ const MO_TA = {
     "alpha": "filter: opacity(0.4)"
 };
 
-function apHieuUng(ten) {
+const apHieuUng = (ten) => {
     const lopCu = [...anh.classList].filter((lop) => lop.startsWith("hu-"));
     anh.classList.remove(...lopCu);
-    anh.classList.add("hu-" + ten);
+    anh.classList.add(`hu-${ten}`);
 
-    thanhNut.querySelectorAll("button").forEach(function (nut) {
-        nut.setAttribute("aria-pressed", nut.dataset.hieuUng === ten ? "true" : "false");
+    thanhNut.querySelectorAll("button").forEach((nut) => {
+        nut.setAttribute("aria-pressed", String(nut.dataset.hieuUng === ten));
     });
 
     tenHieuUng.textContent = MO_TA[ten];
-}
+};
 
-thanhNut.addEventListener("click", function (event) {
+thanhNut.addEventListener("click", (event) => {
     const nut = event.target.closest("button");
     if (nut) {
         apHieuUng(nut.dataset.hieuUng);

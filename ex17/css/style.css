@@ -18,6 +18,15 @@ body {
     color: #1f2937;
 }
 
+.an-di {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
 .the-form {
     width: 560px;
     max-width: 100%;
@@ -38,6 +47,13 @@ body {
 .mo-ta {
     margin: 4px 0 20px;
     color: #6b7280;
+}
+
+.nhom-truong {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
 }
 
 .nhom {

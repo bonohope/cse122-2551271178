@@ -13,6 +13,24 @@
     width: var(--sidebar-width);
 }
 
+.sidebar .nav-link {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.sidebar .nav-link:not(.active):hover,
+.sidebar .nav-link:not(.active):focus-visible {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.sidebar .nav-link:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
 .progress {
     --bs-progress-height: var(--progress-height);
     height: var(--progress-height);

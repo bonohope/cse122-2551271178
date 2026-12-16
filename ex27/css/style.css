@@ -1,5 +1,14 @@
+:root {
+    --cao-anh: 175px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
 .card-img-top {
-    height: 175px;
+    height: var(--cao-anh);
     object-fit: cover;
 }
 

@@ -1,10 +1,15 @@
 :root {
     --nen-trang: #f6f7f8;
+    --nen-khoi: #ffffff;
     --cao-anh: 180px;
 }
 
 .bg-1 {
     background-color: var(--nen-trang);
+}
+
+.bg-white {
+    background-color: var(--nen-khoi);
 }
 
 .navbar > .container {
@@ -33,5 +38,12 @@
 
     .card:hover {
         transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+        --nen-khoi: #1a1e22;
     }
 }

@@ -10,7 +10,7 @@ let cacViec = [
 ];
 let idTiepTheo = 4;
 
-function veDanhSach() {
+const veDanhSach = () => {
     danhSach.innerHTML = "";
 
     if (cacViec.length === 0) {
@@ -20,17 +20,15 @@ function veDanhSach() {
         danhSach.appendChild(li);
     }
 
-    cacViec.forEach(function (viec) {
+    cacViec.forEach((viec) => {
         const li = document.createElement("li");
-        li.className = "viec" + (viec.xong ? " xong" : "");
+        li.className = viec.xong ? "viec xong" : "viec";
 
         const oDanhDau = document.createElement("input");
         oDanhDau.type = "checkbox";
-        oDanhDau.id = "viec-" + viec.id;
+        oDanhDau.id = `viec-${viec.id}`;
         oDanhDau.checked = viec.xong;
-        oDanhDau.addEventListener("change", function () {
-            doiTrangThai(viec.id);
-        });
+        oDanhDau.addEventListener("change", () => doiTrangThai(viec.id));
 
         const nhan = document.createElement("label");
         nhan.htmlFor = oDanhDau.id;
@@ -40,55 +38,47 @@ function veDanhSach() {
         nutXoa.type = "button";
         nutXoa.className = "nut-xoa";
         nutXoa.textContent = "Xoá";
-        nutXoa.setAttribute("aria-label", "Xoá việc: " + viec.ten);
-        nutXoa.addEventListener("click", function () {
-            xoaViec(viec.id);
-        });
+        nutXoa.setAttribute("aria-label", `Xoá việc: ${viec.ten}`);
+        nutXoa.addEventListener("click", () => xoaViec(viec.id));
 
         li.append(oDanhDau, nhan, nutXoa);
         danhSach.appendChild(li);
     });
 
     capNhatSoDem();
-}
+};
 
-function capNhatSoDem() {
-    const conLai = cacViec.filter(function (viec) {
-        return !viec.xong;
-    }).length;
+const capNhatSoDem = () => {
+    const conLai = cacViec.filter((viec) => !viec.xong).length;
 
     if (cacViec.length === 0) {
         demViec.textContent = "";
     } else if (conLai === 0) {
         demViec.textContent = "Tuyệt vời! Đã hoàn thành tất cả công việc.";
     } else {
-        demViec.textContent = "Còn " + conLai + " việc chưa hoàn thành";
+        demViec.textContent = `Còn ${conLai} việc chưa hoàn thành`;
     }
-}
+};
 
-function themViec(ten) {
-    cacViec.push({ id: idTiepTheo++, ten: ten, xong: false });
+const themViec = (ten) => {
+    cacViec.push({ id: idTiepTheo++, ten, xong: false });
     veDanhSach();
-}
+};
 
-function doiTrangThai(id) {
-    const viec = cacViec.find(function (v) {
-        return v.id === id;
-    });
+const doiTrangThai = (id) => {
+    const viec = cacViec.find((v) => v.id === id);
     viec.xong = !viec.xong;
     veDanhSach();
-    document.getElementById("viec-" + id).focus();
-}
+    document.getElementById(`viec-${id}`).focus();
+};
 
-function xoaViec(id) {
-    cacViec = cacViec.filter(function (v) {
-        return v.id !== id;
-    });
+const xoaViec = (id) => {
+    cacViec = cacViec.filter((v) => v.id !== id);
     veDanhSach();
     oViec.focus();
-}
+};
 
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
     const ten = oViec.value.trim();
     if (ten === "") {

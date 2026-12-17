@@ -187,3 +187,19 @@ body {
         padding: 16px;
     }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --vien: #4b5563;
+    }
+
+    body,
+    .noi-dung {
+        background: #1b1b1f;
+        color: #e5e7eb;
+    }
+
+    .noi-dung h1 {
+        color: #ff8a80;
+    }
+}

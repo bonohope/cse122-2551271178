@@ -162,3 +162,28 @@ body {
         justify-content: center;
     }
 }
+
+@media (max-width: 600px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .ten-he-thong {
+        font-size: 20px;
+    }
+
+    .banner img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .noi-dung {
+        padding: 16px;
+    }
+}
